@@ -58,7 +58,7 @@ The User Advocate must:
 
 ## The Rules
 Your GitHub and Trello accounts are **public**.
-* Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
+* Absolutely NO usernames, passwords or certificates. EVER. Store them in your Project Google Account ONLY, if you have to.
 * No personally identifiable information
 * Respect people and their property.
 * If you ask for advice, from anywhere, be respectful and kindly. NEVER rise to trolls.
