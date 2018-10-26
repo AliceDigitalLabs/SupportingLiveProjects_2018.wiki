@@ -8,7 +8,6 @@ One of the first things you should do is appoint roles:
 
 Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.
 
-
 ## Project Manager
 1. As Project Manager, you will create the project Google account, and pass its credentials to the rest of the team.
 
@@ -36,15 +35,17 @@ The User Advocate must:
 1. create a team having your team name (or something close to it)
 2. Invite the team members to the new Trello team.
 3. In the Trello Team Page, create the following boards:
- 1. Overview
- 1. Discussions
- 1. User Stories
- 1. Investigations
- 1. Implementations
- 1. Features
- 1. Design
- 1. Tasks
- 1. Plan
+
+* Overview
+* Discussions
+* User Stories
+* Investigations
+* Implementations
+* Features
+* Design
+* Tasks
+* Plan
+
 When your Tech lead has created your project’s main repository:
 In the Overview Board create a new card called ‘Repo’. 
 In it, put the link to the repository, which your tech lead has created.
