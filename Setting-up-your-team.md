@@ -46,15 +46,15 @@ The User Advocate must:
 * Tasks
 * Plan
 
+4. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards created
+5. Invite the team members as to any Trello boards created
 
-4. In the Overview Board create a new card called ‘Repo’. 
+6. In the Overview Board create a new card called ‘Repo’. 
 * In it, put the link to the main repository
 
-5. In the main repository readme.md, turn the entries for your trello board into links to the actual boards (USE MARKDOWN)
+7. In the main repository readme.md, turn the entries for the trello boards into links to the actual boards (USE MARKDOWN)
 
-6. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards they create
-7. Invite the team members as **write** to any GitHub projects they create
-8. Invite the team members as to any Trello boards they create
+
 
 ## The Rules
 Your GitHub account is **public**.
