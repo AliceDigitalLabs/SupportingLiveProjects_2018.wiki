@@ -7,3 +7,6 @@ One of the first things you should do is appoint roles:
 * user advocate
 
 Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.
+
+
+
