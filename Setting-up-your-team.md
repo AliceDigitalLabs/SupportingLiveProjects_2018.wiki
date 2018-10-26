@@ -32,7 +32,7 @@ The Tech Lead must:
 As User Advocate you’ll be setting up the Trello boards the team needs for their initial discussions
 
 The User Advocate must:
-1. create a team having your team name (or something close to it)
+1. create a Trello team having the team name (or something close to it)
 2. Invite the team members to the new Trello team.
 3. In the Trello Team Page, create the following boards:
 
@@ -46,15 +46,15 @@ The User Advocate must:
 * Tasks
 * Plan
 
-When your Tech lead has created your project’s main repository:
-In the Overview Board create a new card called ‘Repo’. 
-In it, put the link to the repository, which your tech lead has created.
-Go to the repository, created by your Tech Lead
-In the readme.md, turn the entries for your trello board into links to the actual boards (USE MARKDOWN)
 
-1. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards they create
-1. Invite the team members as **write** to any GitHub projects they create
-1. Invite the team members as to any Trello boards they create
+4. In the Overview Board create a new card called ‘Repo’. 
+* In it, put the link to the main repository
+
+5. In the main repository readme.md, turn the entries for your trello board into links to the actual boards (USE MARKDOWN)
+
+6. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards they create
+7. Invite the team members as **write** to any GitHub projects they create
+8. Invite the team members as to any Trello boards they create
 
 ## The Rules
 Your GitHub account is **public**.
