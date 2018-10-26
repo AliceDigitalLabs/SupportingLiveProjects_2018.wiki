@@ -9,7 +9,7 @@ One of the first things you should do is appoint roles:
 Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.
 
 ## Project Manager
-1. As Project Manager, you will create the project Google account, and pass its credentials to the rest of the team.
+1. As Project Manager, you will create the project Google account, and pass its credentials to the rest of the team.  
 
 The Project  Manager must:
 1. set up a project GMail Account which will represent the Project's interests. Eg. 
@@ -19,14 +19,14 @@ MMU_<teamname>_2017@gmail.com  ---->   MMU_TeamGreen_2017@gmail.com
 This is your Project Identity.
 
 ## Tech Lead
-As Tech Lead, you will create the team’s GitHub organisation.
-The Tech Lead must:
+As Tech Lead, you will create the team’s GitHub organisation.  
+The Tech Lead must:  
 1. use their GitHub Account to set up a Project Organisation. Invite all team members to the organisation
 1. use their GitHub Account to set up a Project Team within the Project Organisation. Invite all team members to the team.
 1. Invite [Alice](https://github.com/AliceDigitalLabs), as an **admin** to the Project Team
 1. use their GitHub account to fork the base project, the [live projects template](https://github.com/CMDT/LiveProjectsTemplate).
 1. rename the project suitably
-1. Invite the Project Team to the project
+1. invite the Project Team to the project
 
 ## User Advocate
 As User Advocate you’ll be setting up the Trello boards the team needs for their initial discussions
