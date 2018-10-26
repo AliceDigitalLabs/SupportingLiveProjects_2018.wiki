@@ -33,8 +33,8 @@ As User Advocate you’ll be setting up the Trello boards the team needs for the
 
 The User Advocate must:
 1. create a Trello team having the team name (or something close to it)
-2. Invite the team members to the new Trello team.
-3. In the Trello Team Page, create the following boards:
+2. invite the team members to the new Trello team.
+3. create the following boards, in the Trello team:
 
 * Overview
 * Discussions
@@ -57,15 +57,12 @@ The User Advocate must:
 
 
 ## The Rules
-Your GitHub account is **public**.
+Your GitHub and Trello accounts are **public**.
 * Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
-
-
-Your GitHub account is **public**.
-1. No personally identifiable information
-2. Respect people and their property.
-3. If you ask for advice, from anywhere, be respectful and kindly. NEVER rise to trolls.
-4. If you're unsure about a license, ask [[Alice|Support]]
+* No personally identifiable information
+* Respect people and their property.
+* If you ask for advice, from anywhere, be respectful and kindly. NEVER rise to trolls.
+* If you're unsure about a license, ask [[Alice|Support]]
 
 
 
