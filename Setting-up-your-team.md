@@ -36,15 +36,15 @@ The User Advocate must:
 1. create a team having your team name (or something close to it)
 2. Invite the team members to the new Trello team.
 3. In the Trello Team Page, create the following boards:
-Overview
-Discussions
-User Stories
-Investigations
-Implementations
-Features
-Design
-Tasks
-Plan
+ 1. Overview
+ 1. Discussions
+ 1. User Stories
+ 1. Investigations
+ 1. Implementations
+ 1. Features
+ 1. Design
+ 1. Tasks
+ 1. Plan
 When your Tech lead has created your project’s main repository:
 In the Overview Board create a new card called ‘Repo’. 
 In it, put the link to the repository, which your tech lead has created.
