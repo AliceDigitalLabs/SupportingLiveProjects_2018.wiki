@@ -14,7 +14,7 @@ Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/m
 The Project  Manager must:
 1. set up a project GMail Account which will represent the Project's interests. Eg. 
 ```
-MMU_<teamname>_2017@gmail.com  ---->   MMU_TeamGreen_2017@gmail.com 
+MMU_<teamname>_2018@gmail.com  ---->   MMU_TeamGreen_2018@gmail.com 
 ```  
 This is your Project Identity.
 
