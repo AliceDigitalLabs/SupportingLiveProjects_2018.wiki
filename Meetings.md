@@ -1,0 +1,16 @@
+Want to come in and chat? Easy peasy! 
+
+# Whoa!
+[[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
+(but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs)
+
+# Requesting a meeting
+1. Check out the [meeting board](https://docs.google.com/spreadsheets/d/1ooPm3lz_OnGsfp8CM9Bgm2rZYuX_BoL89d-SR7TdBws/edit?usp=sharing) and pick a slot.
+1. Use your Project Identity to send an Email to Alice.
+1. Use a subject: 'Meeting'
+1. In the email: your team name, date and time of your requested slot
+1. Wait for the response. We'll try and get back to you within the hour
+1. When it's time for your meeting, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs.
+1. That's it - see you soon!
+
+
