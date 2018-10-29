@@ -12,7 +12,7 @@ DigitalLabs are your client: we are exactly the same as the other Live Project c
 
 * If you're after some example code go [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Example-Code)  
 * If you need help with using Trello boards to help manage your team, go [[here|Using-Trello-For-Project-Requirements,-Design-and-Estimate]].  
-* If you need to understand Prof. Dev formal course assessment, go [[here|Assessment]].  
+* If you need to understand Prof. Dev formal course assessment, take a look at the Unit Handbook, [here](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1740885).  
 * If you're requesting a meeting, go [[here|Meetings]]  
 * If you need support go [[here|Support]]  
 * If you're setting up your team, go [[here|Setting-up-your-team]]  
