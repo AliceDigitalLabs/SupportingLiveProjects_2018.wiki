@@ -1,1 +1,19 @@
-Welcome to the SupportingLiveProjects_2018 wiki!
+## DigitalLabs Live Projects 
+This is where to come to if you have a project problem, or you need some information.  
+
+DigitalLabs are your client: we are exactly the same as the other Live Project clients, with two exceptions: 
+
+1. We belong to the University
+1. We have a program to help support you
+
+------------
+
+## We've got it covered!
+
+* If you're after some example code go [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Example-Code)  
+* If you need help with using Trello boards to help manage your team, go [[here|Using-Trello-For-Project-Requirements,-Design-and-Estimate]].  
+* If you need to understand Prof. Dev formal course assessment, go [[here|Assessment]].  
+* If you're requesting a meeting, go [[here|Meetings]]  
+* If you need support go [[here|Support]]  
+* If you're setting up your team, go [[here|Setting-up-your-team]]  
+* If you're making a delivery, go [[here|Making-a-delivery]]  
