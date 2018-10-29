@@ -1,6 +1,6 @@
 # Trello Boards
-We use Trello to help us run a [project](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/blob/master/docs/handout/your_project.pdf)   
-You can use Trello boards, to get you to an MVP [estimate](https://github.com/TheUrbanWild/WildLogging/tree/master/docs/proposal) which fits your [budget](https://github.com/TheUrbanWild/WildLogging/tree/master/docs/budget)
+We use Trello to help us run a [project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md)   
+You can use Trello boards, to get you to an MVP [estimate](https://trello.com/b/QmXNmJnk/tasks) which fits your [budget](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/budget)
 
 We use the following Trello Boards:
 
