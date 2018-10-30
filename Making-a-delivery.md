@@ -1,0 +1,43 @@
+We love deliveries!
+# Whoa!
+[[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
+(but if you need help with this, come to [[The Shed|the-shed]]
+
+# Deliveries
+You can deliver many things to your client, in many different ways:
+1. Product Binary Release
+  * mobile app
+  * video / audio / 3D / animation
+  * compiled binary for hardware, such as arduino, or RaspberryPi
+1. Product source code release
+  * mobile app
+  * video / audio / 3D / animation
+  * compiled binary for hardware, such as arduino, or RaspberryPi
+  * single page web app
+  * server scripts
+1. Documentation Release
+  * requirements
+  * designs
+  * wireframe, such as on GitHub pages
+1. Trello Board Release
+  * Overview
+  * Discussions
+  * User Stories
+  * Investigations
+  * Implementations
+  * Features
+  * Design
+  * Tasks
+  * Plan
+
+... but for all of these do the same thing:
+
+1. In your main project repo, create a top-level directory called 'deliveries'
+1. For any delivery, simply create a markdown file in this directory, of the format:
+  * delivery_yyyy.mm.dd.nn.md (date, and a number (you might deliver several things on the same day)
+1. Add a link to the thing you are delivering in the file
+1. Add a brief description, so the client knows what it is.
+1. Make sure Alice has access to what you are delivering!
+1. Send an email to Alice with a link to the delivery file.
+
+
