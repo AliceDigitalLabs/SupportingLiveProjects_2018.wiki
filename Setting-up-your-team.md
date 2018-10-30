@@ -20,16 +20,16 @@ Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/m
 As Client Advocate, you will introduce yourself and your team to the client.
 Note: this task is dependent upon the Tech Lead, producing the project and organisation repo
 Note: this task is dependent upon the PM producing the project google account.
-1.	Introduce yourself and your team to your client
-2.	Obtain the full briefing documentation from the client. 
- a.	Check the documentation into the project repo:
- b.	/documentation/brief
-3.	Make an appointment with your client:
- a.	Minimum 1 hour, to discuss the brief
- b.	Meet the team and discuss the brief BEFORE you meet the client. 
- c.	DON’T GO IN COLD!
-4.	Use the Project Gmail Account for all communications with the client
- a.	Project Gmail account is created by the PM.
+1. Introduce yourself and your team to your client
+1. Obtain the full briefing documentation from the client. 
+1. Check the documentation into the project repo:
+ 1. /documentation/brief
+1. Make an appointment with your client:
+ 1. Minimum 1 hour, to discuss the brief
+1. Meet the team and discuss the brief BEFORE you meet the client. 
+1. DON’T GO IN COLD!
+1. Use the Project Gmail Account for all communications with the client
+ 1. Project Gmail account is created by the PM.
 
 
 ### Project Manager
