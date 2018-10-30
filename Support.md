@@ -1,4 +1,4 @@
-Need some advice or information?  Ask Alice. Alice is DigitalLabs' support entity. We use her identity to represent all of us at DigitalLabs, and give you a single point of contact.
+Need some advice or information?  Ask [Alice](https://digitallabs.mmu.ac.uk/alice-biography/). Alice is DigitalLabs' support entity. We use her identity to represent all of us at DigitalLabs, and give you a single point of contact.
 
 # Whoa!
 [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
