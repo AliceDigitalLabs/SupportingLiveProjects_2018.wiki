@@ -38,6 +38,7 @@ You can deliver many things to your client, in many different ways:
 1. Add a link to the thing you are delivering in the file
 1. Add a brief description, so the client knows what it is.
 1. Make sure Alice has access to what you are delivering!
-1. Send an email to Alice with a link to the delivery file.
+1. Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
+  * In the subject area, write a title beginning with 'Delivery'
 
 
