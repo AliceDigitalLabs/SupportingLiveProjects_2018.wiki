@@ -7,8 +7,32 @@ One of the first things you should do is appoint roles:
 * user advocate
 
 Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.
+## Summary
+1. PM: Create a new Google Account for the project
+1. Tech Lead: Create a GitHub Organisation for the Team 
+1. Client Advocate: Obtain a full Client Brief. Make an appointment with your client
+1. User Advocate: Create a Trello Team, and invite your team members 
+1. PM: Send an email to Alice, from the Project Google Account
 
-## Project Manager
+## Detail
+
+### Client Advocate
+As Client Advocate, you will introduce yourself and your team to the client.
+Note: this task is dependent upon the Tech Lead, producing the project and organisation repo
+Note: this task is dependent upon the PM producing the project google account.
+1.	Introduce yourself and your team to your client
+2.	Obtain the full briefing documentation from the client. 
+ a.	Check the documentation into the project repo:
+ b.	/documentation/brief
+3.	Make an appointment with your client:
+ a.	Minimum 1 hour, to discuss the brief
+ b.	Meet the team and discuss the brief BEFORE you meet the client. 
+ c.	DON’T GO IN COLD!
+4.	Use the Project Gmail Account for all communications with the client
+ a.	Project Gmail account is created by the PM.
+
+
+### Project Manager
 1. As Project Manager, you will create the project Google account, and pass its credentials to the rest of the team.  
 
 The Project  Manager must:
@@ -18,7 +42,7 @@ MMU_<teamname>_2018@gmail.com  ---->   MMU_TeamGreen_2018@gmail.com
 ```  
 This is your Project Identity.
 
-## Tech Lead
+### Tech Lead
 As Tech Lead, you will create the team’s GitHub organisation.  
 The Tech Lead must:  
 1. use their GitHub Account to set up a Project Organisation. Invite all team members to the organisation
@@ -28,7 +52,7 @@ The Tech Lead must:
 1. rename the project suitably
 1. invite the Project Team to the project
 
-## User Advocate
+### User Advocate
 As User Advocate you’ll be setting up the Trello boards the team needs for their initial discussions
 
 The User Advocate must:
