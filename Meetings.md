@@ -2,7 +2,7 @@ Want to come in and chat? Easy peasy!
 
 # Whoa!
 [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
-(but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs)
+(but if you need help with this, come to the [[Shed|The-Shed]]. Ask for DigitalLabs)
 
 # Requesting a meeting
 1. Check out the [meeting board](https://docs.google.com/spreadsheets/d/1ooPm3lz_OnGsfp8CM9Bgm2rZYuX_BoL89d-SR7TdBws/edit?usp=sharing) and pick a slot.
