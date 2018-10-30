@@ -1,18 +1,14 @@
 # People
 One of the first things you should do is appoint roles:
 
-1. Root level
-  * Second level
-    * Third level
-  * Back to second level
-
 
 * client advocate
 * project manager
 * technical lead
 * user advocate
 
-Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.
+Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.  
+
 ## Summary
 1. PM: Create a new Google Account for the project
 1. Tech Lead: Create a GitHub Organisation for the Team 
