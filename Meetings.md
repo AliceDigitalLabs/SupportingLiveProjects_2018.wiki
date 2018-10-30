@@ -6,7 +6,7 @@ Want to come in and chat? Easy peasy!
 
 # Requesting a meeting
 1. Check out the [meeting board](https://docs.google.com/spreadsheets/d/1ooPm3lz_OnGsfp8CM9Bgm2rZYuX_BoL89d-SR7TdBws/edit?usp=sharing) and pick a slot.
-1. Use your Project Identity to send an Email to Alice.
+1. Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
 1. Use a subject: 'Meeting'
 1. In the email: your team name, date and time of your requested slot
 1. Wait for the response. We'll try and get back to you within the hour
