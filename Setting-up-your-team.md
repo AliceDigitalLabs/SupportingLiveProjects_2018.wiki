@@ -9,14 +9,14 @@ One of the first things you should do is appoint roles:
 
 Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/your_project.md) pages for an outline of what they do.  
 
-## Summary
+## Set-up your team accounts: Summary
 1. PM: Create a new Google Account for the project
 1. Tech Lead: Create a GitHub Organisation for the Team 
 1. Client Advocate: Obtain a full Client Brief. Make an appointment with your client
 1. User Advocate: Create a Trello Team, and invite your team members 
 1. PM: Send an email to Alice, from the Project Google Account
 
-## Detail
+## Set-up your team accounts: Detail
 
 ### Client Advocate
 As Client Advocate, you will introduce yourself and your team to the client.
