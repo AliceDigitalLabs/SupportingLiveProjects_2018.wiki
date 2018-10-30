@@ -5,7 +5,7 @@ Need some advice or information?  Ask Alice. Alice is DigitalLabs' support entit
 (but if you need help with this, come to [[The Shed|the-shed]]. Ask for DigitalLabs)
 # Team Members
 Ask your Client Advocate to contact [Alice](mailto:alicedigitallabs@gmail.com) on your behalf. We are looking after many teams this year, so it's really important that we keep traffic down. If it's really urgent, please come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). We'll be very happy to see you! 
-# Project Managers
+# Client Advocates
 Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
 In the subject area, write a title which is easy to categorise, and preface it with 'Question' for example:  
 ```
