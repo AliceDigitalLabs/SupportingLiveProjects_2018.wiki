@@ -4,6 +4,16 @@ We love deliveries!
 (but if you need help with this, come to [[The Shed|the-shed]]
 
 # Deliveries
+
+1. In your main project repo, create a top-level directory called 'deliveries'
+1. For any delivery, simply create a markdown file in this directory, of the format:
+  * delivery_yyyy.mm.dd.nn.md (date, and a number (you might deliver several things on the same day)
+1. Add a link to the thing you are delivering in the file
+1. Add a brief description, so the we know what it is.
+1. Make sure Alice has access to what you are delivering!
+1. Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
+  * In the subject area, write a title beginning with 'Delivery'
+
 You can deliver many things to your client, in many different ways:
 1. Product Binary Release
   * mobile app
@@ -30,15 +40,6 @@ You can deliver many things to your client, in many different ways:
   * Tasks
   * Plan
 
-... but for all of these do the same thing:
-
-1. In your main project repo, create a top-level directory called 'deliveries'
-1. For any delivery, simply create a markdown file in this directory, of the format:
-  * delivery_yyyy.mm.dd.nn.md (date, and a number (you might deliver several things on the same day)
-1. Add a link to the thing you are delivering in the file
-1. Add a brief description, so the client knows what it is.
-1. Make sure Alice has access to what you are delivering!
-1. Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
-  * In the subject area, write a title beginning with 'Delivery'
+... but for all of these, you can deliver in the same way :-) Thanks!
 
 
