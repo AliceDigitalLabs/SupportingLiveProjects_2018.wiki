@@ -1,6 +1,16 @@
 Got some code you want to share?
 
 Tell us and we'll put it on here!
+## Example Projects
+These are fully-worked examples of projects using minimal tools and resources, run in exactly the same way as Live Projects.
+
+### Wild Logging
+A simple project to collect wild-life sightings from around the UK, and to present them on a map.
+You can find the project front-page [here](https://github.com/TheUrbanWild/WildLogging)
+You can also find Dave's write-up of his construction, 6 months after we threw out the design, [here](https://digitallabs.mmu.ac.uk/taming-the-urban-wild/)
+
+
+
 
 ## Code
 #### Lists
