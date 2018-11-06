@@ -1,4 +1,11 @@
-## DigitalLabs Live Projects 
+# Latest
+Right now, you'll be looking to book a meeting with us to say hello!   
+Make sure you have [[set-up your team|Setting-up-your-team]] first, and then go [[here|Meetings]] to make contact.  
+See you soon!
+Alice
+
+------------
+# DigitalLabs Live Projects 
 This is where to come to if you have a project problem, or you need some information.  
 
 DigitalLabs are your client: we are exactly the same as the other Live Project clients, with two exceptions: 
@@ -8,13 +15,7 @@ DigitalLabs are your client: we are exactly the same as the other Live Project c
 
 ------------
 
-## Latest
-Right now, you'll be looking to book a meeting with us to say hello! 
-Make sure you have [[set-up your team|Setting-up-your-team]] first, and then go [[here|Meetings]] to make contact. 
-See you soon!
-Alice
 
-------------
 
 ## We've got it covered!
 
