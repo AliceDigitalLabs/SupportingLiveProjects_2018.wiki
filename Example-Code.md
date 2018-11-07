@@ -16,7 +16,7 @@ A research team saves the data from their instrument as CSV files on MS OneDrive
 Time Series Data Capture allows a user to browse all the data files and select the ones needed for import. The import applies calculations to the data set, while storing in a Mongo DB database.   
 Once the data is stored the user can visualise it: multi-variable data can be overlaid on the same chart, panned and zoomed, and offset, so that features from one dataset can be compared with those of another.  
 The user has full control of visibility; they can mark a dataset as public or private. Once a dataset is public, a link to a particular visualisation can be generated and sent.  
-You can find the project's front page [here](https://github.com/CMDT/TimeSeriesDataCapture)  
+You can find the project's front page [here](https://github.com/aliceliveprojects/TimeSeriesDataCapture)  
 You can also find the developer's diary and write up (thanks Yusof!) [here](https://digitallabs.mmu.ac.uk/team/yusofs-diary/)   
 
 ## Code
