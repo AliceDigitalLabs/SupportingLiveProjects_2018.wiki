@@ -19,9 +19,9 @@ Check out our [Your Project](https://github.com/CMDT/LiveProjectsTemplate/blob/m
 ## Set-up your team accounts: Detail
 
 ### Client Advocate
-As Client Advocate, you will introduce yourself and your team to the client.
-Note: this task is dependent upon the Tech Lead, producing the project and organisation repo
-Note: this task is dependent upon the PM producing the project google account.
+As Client Advocate, you will introduce yourself and your team to the client.  
+Note: this task is dependent upon the Tech Lead, producing the project and organisation repo  
+Note: this task is dependent upon the PM producing the project google account.  
 1. Introduce yourself and your team to your client
 1. Obtain the full briefing documentation from the client. 
 1. Check the documentation into the project repo:
