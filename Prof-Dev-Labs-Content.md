@@ -37,9 +37,10 @@ Lab [worksheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1897493)
 [Cheat Sheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1903850)  
  
 ## Tasks
-In this lab, we looked at an example process to follow, which uses simple tools to help understand and document requirements, collate ideas, and describe an entire product. We looked a how this description could be broken down into components and finally tasks, which could be used to estimate the amount of effort required to construct the product.
-We understood how we could compare the estimate against the project construction budget, found using the [effort commitment spreadsheet](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/budget/effort_commitment.xlsx).
-Finally, we looked at two worked example projects, which show the process in use. 
+In this lab, we looked at an example process to follow, which uses simple tools to help understand and document requirements, collate ideas, and describe an entire product.  
+We looked a how this description could be broken down into components and finally tasks, which could be used to estimate the amount of effort required to construct the product.  
+We understood how we could compare the estimate against the project construction budget, found using the [effort commitment spreadsheet](https://github.com/CMDT/LiveProjectsTemplate/blob/master/documentation/budget/effort_commitment.xlsx).  
+Finally, we looked at two worked example projects, which show the process in use.   
 
 [Slides](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1903848)   
 [Cheat Sheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1903850)  
