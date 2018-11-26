@@ -1,4 +1,11 @@
 # Latest
+
+## Using tools on the CMDT PCs
+You'll have noticed that our friends in ISDS keep the Uni PCs looking shiny and new, by ensuring that people don't install applications which could be dangerous. The CMDT machines have a truly excellent array of pre-installed applications, which have been requested by your tutors. There are some holes, however, which we will attempt to plug, using no-risk open source applications, which run in the browser.
+
+
+------------ 
+(superceded 2018.11.26)
 Right now, you'll be looking to book a meeting with us to say hello!   
 Make sure you have [[set-up your team|Setting-up-your-team]] first, and then go [[here|Meetings]] to make contact.  
 See you soon!
