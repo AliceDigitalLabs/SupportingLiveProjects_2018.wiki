@@ -14,6 +14,12 @@ H:\>python --version
 Python 3.6.2
 ```
 
+```
+H:\>pip --version
+pip 18.1 from c:\python36\lib\site-packages\pip (python 3.6)
+```
+
+
 ## Evolus Pencil
 Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy to use, and which exports your wireframes to html - so you can show them off, on GitHub Pages. It's simpler to master than AxureRP, and gives you results in half the time. 
 ### Building Evolus Pencil from source
@@ -27,7 +33,45 @@ Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy 
 
 
 ## OmniDB
-[OmniDB](https://omnidb.org/en/) is a full featured Postgres database tool, which can be used from the browser. You can use this tool to connect to an empty database, and build it completely from scratch, using a nice GUI, rather than PSQL. Once done, you can export the whole thing or just its schema. Point is; it gets you moving quickly on getting you database up and running.
+[OmniDB](https://omnidb.org/en/) is a full featured Postgres database tool, which can be used from the browser. You can use this tool to connect to an empty database, and build it completely from scratch, using a nice GUI, rather than PSQL. Once done, you can export the whole thing or just its schema. Point is; it gets you moving quickly, getting your database up and running. It works on both local databases, and those accessible via a Postgres connection URL (Hosted, Heroku, AWS)
+
+1. Using GitHub desktop, clone the [OmniDB repo]() to your H:\ drive.
+1. In a cmd.exe (Command Prompt) window, go to the directory you cloned to.
+1. Type the command `pip install -r requirements.txt`
+1. This uses the Python package manager, Pip, to install all the dependencies found in requirements.txt
+1. Once done, `cd OmniDB`
+1. Then, `python omnidb-server.py`
+1. A Django server should start running from the command prompt:
+
+```
+Starting OmniDB websocket...
+Checking port availability...
+Starting websocket server at port 25482.
+Starting OmniDB server...
+Checking port availability...
+Starting server OmniDB 2.12.0 at 127.0.0.1:8000.
+Starting migration of user database from version 0.0.0 to version 2.12.0...
+OmniDB successfully migrated user database from version 0.0.0 to version 2.12.0
+Open OmniDB in your favorite browser
+```
+
+**DON'T FORGET!!** the server is running at  
+```
+localhost:8000
+```  
+You will need to login to the OmniDB service. Use the following default credentials:
+
+```
+username: admin
+password: admin
+```
+
+That's it!
+
+
+
+
+ 
 
 
 
