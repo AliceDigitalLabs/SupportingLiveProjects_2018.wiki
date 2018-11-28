@@ -31,6 +31,15 @@ Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy 
 1. Type the command `npm start`.
 1. Evolus Pencil should start, just as if you had installed it.
 
+Once you've installed Pencil, don't forget to add the [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). It will allow you to export really fine html. Full instructions for use:
+
+**Your mockup must have one page called "Start"! If you do not do this, the template will not know which of your pages to show first.**  
+
+1. Install the template through the Pencil > Tools > Manage Export Template menu
+1. Export your mockup with the template by using the Document > Export Document... wizard.
+1. Choose to export a Single web page for the Output format
+1. Select All pages in the document for pages to export
+1. Select the Pretotype Template as your export template, provide a destination and click Done
 
 ## OmniDB
 [OmniDB](https://omnidb.org/en/) is a full featured Postgres database tool, which can be used from the browser. You can use this tool to connect to an empty database, and build it completely from scratch, using a nice GUI, rather than PSQL. Once done, you can export the whole thing or just its schema. Point is; it gets you moving quickly, getting your database up and running. It works on both local databases, and those accessible via a Postgres connection URL (Hosted, Heroku, AWS)
