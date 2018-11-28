@@ -31,7 +31,11 @@ Evolus Pencil is a prototyping and wireframing tool, which is ridiculously easy 
 1. Type the command `npm start`.
 1. Evolus Pencil should start, just as if you had installed it.
 
-Once you've installed Pencil, don't forget to add the [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). It will allow you to export really fine html. Full instructions for use:
+### Exporting as a webpage
+Once you've installed Pencil, don't forget to add the [Evolus Pencil Pretotype Plugin](https://rudylattae.github.io/evoluspencil-pretotype-template/). 
+It will allow you to export really fine html, which you can publish onto GitHub pages. 
+
+#### Full instructions for use:
 
 **Your mockup must have one page called "Start"! If you do not do this, the template will not know which of your pages to show first.**  
 
