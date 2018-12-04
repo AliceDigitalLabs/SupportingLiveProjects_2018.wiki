@@ -26,12 +26,17 @@ All DigitalLabs Projects use:
 
 ## Code
 #### Lists
+Application which implements a list and a detail view - also pretends to go off somewhere to get the data, showing how to use an asynchronous call to a promise.
 ##### Web Application
 You can find it demoed here: https://littlelist.github.io/
 And the source code here: https://github.com/littlelist/littlelist.github.io/
-
 ##### Mobile App
 see the source code for this here: https://github.com/AliceDigitalLabs/little_list
+
+#### Horizontal scrolling
+An application which scrolls text across the screen.
+##### Mobile App
+Here's the [source code](https://github.com/aliceliveprojects/little_scroll) for little_scroll
 
 #### Maps
 ##### Web Application
@@ -48,11 +53,20 @@ Here's the [source code](https://github.com/aliceliveprojects/little_scanner_SPW
 ##### Mobile App 
 Here's the [source code](https://github.com/aliceliveprojects/little_scanner) for little_scanner
 
+#### Unauthenticated API
+Make HTTP calls to a RESTFUL open API
+##### Web Application
+Here's the [source code](https://github.com/aliceliveprojects/little_board) for [little_board_spwa](https://aliceliveprojects.github.io/little_board/)
+
+
 #### OneDrive
 Login a user to a OneDrive account which they own, and then allow them to download a file.
 ##### Web Application
 Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_spwa) for [little_onedrive_spwa](https://aliceliveprojects.github.io/little_onedrive_spwa/)
 ##### Mobile App
 Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_app) for little_onedrive_app
+
+
+
 
 
