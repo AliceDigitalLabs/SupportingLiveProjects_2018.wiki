@@ -65,8 +65,3 @@ Login a user to a OneDrive account which they own, and then allow them to downlo
 Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_spwa) for [little_onedrive_spwa](https://aliceliveprojects.github.io/little_onedrive_spwa/)
 #### Mobile App
 Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_app) for little_onedrive_app
-
-
-
-
-
