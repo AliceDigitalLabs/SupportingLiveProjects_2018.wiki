@@ -36,6 +36,19 @@ And the source code here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.g
 ##### Mobile App
 see the source code for the mobile app here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io/tree/master/Docs
 
+#### QR Scanning
+Scan a QR Code to a string, with these cross platform sample apps:
+##### Web Application
+Here's the [source code](https://github.com/aliceliveprojects/little_scanner_SPWA) for [little_scanner_SPWA](https://aliceliveprojects.github.io/little_scanner_SPWA/)
+##### Mobile App 
+Here's the [source code](https://github.com/aliceliveprojects/little_scanner) for little_scanner
+
+#### OneDrive
+Login a user to a OneDrive account which they own, and then allow them to download a file.
+##### Web Application
+Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_spwa) for [little_onedrive_spwa]()
+##### Mobile App
+Here's the [source code](https://github.com/aliceliveprojects/little_onedrive_app) for little_onedrive_app
 ## Tutorials
 
 [Ionic Framework V1](https://ionicframework.com/docs/v1/getting-started/)  
