@@ -1,5 +1,10 @@
 # Latest
 
+## Need some help writing user stories?
+
+Here's a [worked example](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template) to get you started.
+
+
 ## Using tools on the CMDT PCs
 You'll have noticed that our friends in ISDS keep the Uni PCs looking shiny and new, by ensuring that people don't install applications which could be dangerous. The CMDT machines have a truly excellent array of pre-installed applications, which have been requested by your tutors. There are some holes, however, which we will attempt to plug, using no-risk open source applications, which run in the browser.  
 Take a look [[here|Additional-Tools-from-Github]] for tools you can build directly from their open-source repos on GitHub.
