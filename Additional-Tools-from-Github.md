@@ -48,7 +48,7 @@ It will allow you to export really fine html, which you can publish onto GitHub 
 ## OmniDB
 [OmniDB](https://omnidb.org/en/) is a full featured Postgres database tool, which can be used from the browser. You can use this tool to connect to an empty database, and build it completely from scratch, using a nice GUI, rather than PSQL. Once done, you can export the whole thing or just its schema. Point is; it gets you moving quickly, getting your database up and running. It works on both local databases, and those accessible via a Postgres connection URL (Hosted, Heroku, AWS)
 
-1. Using GitHub desktop, clone the [OmniDB repo]() to your H:\ drive.
+1. Using GitHub desktop, clone the [OmniDB repo](https://github.com/OmniDB/OmniDB) to your H:\ drive.
 1. In a cmd.exe (Command Prompt) window, go to the directory you cloned to.
 1. Type the command `pip install -r requirements.txt`
 1. This uses the Python package manager, Pip, to install all the dependencies found in requirements.txt
