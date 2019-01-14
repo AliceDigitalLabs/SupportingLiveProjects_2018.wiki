@@ -2,7 +2,7 @@ Hey there, DigitalLabs teams!
 
 There are now just 11 weeks until your Live Project showcase event. That's not long.
 
-That's why we're putting on Workshops:
+That's why we're putting on **Workshops!**
 
 **Every Tuesday and Thursday evening**  
 **5pm until 8pm**  
