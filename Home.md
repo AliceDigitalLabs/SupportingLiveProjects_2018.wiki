@@ -1,5 +1,9 @@
 # Latest
 
+## We're Starting up the Workshops!
+
+Take a look at our workshop schedule [here]()
+
 ## Need to provide a login facility to your Single Page Web application? Need to send Authentication tokens to your Web API?
 
 We're on it. Expect an update to the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) this week, to show you how.
