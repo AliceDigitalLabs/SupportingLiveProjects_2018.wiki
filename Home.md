@@ -1,8 +1,8 @@
 # Latest
 
-## Need to provide a login and authentication facility to your Single Page Web application? 
+## Need to provide a login facility to your Single Page Web application? Need to send Authentication tokens to your Web API?
 
-We're on it. Expect an update to the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) this week!
+We're on it. Expect an update to the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) this week, to show you how.
 
 ## Need to protect your RESTful Server?  
 
