@@ -1,39 +1,40 @@
 We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in.
 
-Do you and your client yet have an agreement about what you are going to do?
+**Do you and your client yet have an agreement about what you are going to do?**
 
 1. What's the brief (10 mins)?
    1. Take 10 minutes to look at the project brief for your project. 
    1. You've been working for some time on the project; look at the brief with your added experience.
 
-Do you know how much effort is available to your team?   
+**Do you know how much effort is available to your team?**   
  
 1. Fill-in the effort_committment spreadsheet to find:
    1. How much effort has been spent
    1. How much effort is left
 
-Everybody is pretty much in the same boat - want some proof? Here we go then...!
+**Everybody is pretty much in the same boat - want some proof? Here we go then...!**
 
 1. Where are we (30 mins)?
    1. Each team's Client Advocate and one other gets 2 minutes to share there experiences with the workshop.
-   1. Give us:
+   1. Stand up, say hello, and let us know:
       1. How far you've got so far
       1. What's gone great
       1. What's gone badly
 
-Now we're going to take a good look at what the way forward looks like. 
-First, is everyone in the team happy with what they are doing?
+**Now we're going to take a good look at what the way forward looks like.**
+
+**First, is everyone in the team happy with what they are doing?**
 
 1. Revisit Roles (15 mins)
    1. Do we have the right people doing the right things?
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign key roles if necessary
 
-Now let's have a look at the project from a technical point of view. 
+**Now let's have a look at the project from a technical point of view.**   
 
-Answer all these questions - stick them in a Trello card, on your discussions board, so you can see them.
+**Answer these questions - stick them in a Trello card, on your discussions board, so you can see them.**
 
-1. Do you know what  technologies are required of your brief?
+1. Do you know what technologies are required of your brief?
    1. Mobile?
    1. Web App?
    1. Web Service?
@@ -50,7 +51,7 @@ Answer all these questions - stick them in a Trello card, on your discussions bo
 1. Do you have any user-facing components?
    1. state the main user-facing components
 
-Now, for the rest of the workshop, we'll be looking at this:    
+**Now, for the rest of the workshop, we'll be looking at this:**    
 
 1. Can you describe how the end user interacts with the user-facing components to accomplish their goal? 
    1. Can you identify the MVP from these descriptions?
@@ -59,11 +60,12 @@ Now, for the rest of the workshop, we'll be looking at this:
       1. User Stories
       1. Wireframes - prototype
 
-At the end of the workshop things should be MUCH clearer to you then when you came in! 
 
-**Session End** (5 mins)
+**Workshop End End** (5 mins)
+**At the end of the workshop things should be MUCH clearer to you then when you came in!** 
+
 1. Does the description of your project fulfil the requirement of the MVP?
 1. Can you identify what is possible to get done?
    * Define Investigations to do
-1. If not, work on it until next meeting!
+1. If not, work on it until next time!
 
