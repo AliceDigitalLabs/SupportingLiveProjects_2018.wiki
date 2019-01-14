@@ -1,4 +1,9 @@
 # Latest
+
+## Need to provide a login and authentication facility to your Single Page Web application? 
+
+We're on it. Expect an update to the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) this week!
+
 ## Need to protect your RESTful Server?  
 
 We updated the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) to show you how we use the Auth0 PaaS to provide OAuth-based authentication to endpoints on our service. 
