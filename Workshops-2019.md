@@ -4,11 +4,11 @@ There are now just 11 weeks until your Live Project showcase event. That's not l
 
 That's why we're putting on Workshops:
 
-**Every Tuesday and Thursday evening**
-**5pm until 8pm**
-**in the Shed.** 
+**Every Tuesday and Thursday evening**  
+**5pm until 8pm**  
+**in the Shed.**   
 
-**Bring your laptop!** 
+**Bring your laptop!**   
 
 Each workshop has a main topic: we'll introduce it, point in the direction of the resources we have, and then let you work on your projects in that area. Most projects have commonalities, so you should aways find something of relevance. If not, come anyway; we're here, and will help you with whatever problems you have. 
 
