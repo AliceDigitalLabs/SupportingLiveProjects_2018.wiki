@@ -2,7 +2,7 @@
 
 ## We're Starting up the Workshops!
 
-Take a look at our workshop schedule [here]()
+Take a look at our workshop schedule [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019)
 
 ## Need to provide a login facility to your Single Page Web application? Need to send Authentication tokens to your Web API?
 
