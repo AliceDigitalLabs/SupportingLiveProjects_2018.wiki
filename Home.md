@@ -1,5 +1,13 @@
 # Latest
-## Need to write a RESTFul Server?
+## Need to protect your RESTful Server?  
+
+We updated the WildLogging [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) to show you how we use the Auth0 PaaS to provide OAuth-based authentication to endpoints on our service. 
+This means that nobody can alter or delete items in the database, unless they have an account (controlled by you!)
+The WildLogging example is simple enough for you rip out bits and use them in your own code.
+Best of luck :-)
+
+## Need to write a RESTFul Server?  
+
 Remember the [Urban Wild](https://github.com/TheUrbanWild/WildLogging)? We relied on a PaaS called Restlet to provide us with a REST server. Now we want to use a different provider. This [article and project](https://github.com/aliceliveprojects/WildLoggingDBParent) shows you how we implemented a Postgres-backed web-service with the same REST-interface, so we could simply point the Urban Wild single page web app at that, instead.
 This article will take you through
 * RESTful APIs
