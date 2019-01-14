@@ -2,7 +2,17 @@ Hey there, DigitalLabs teams!
 
 There are now just 11 weeks until your Live Project showcase event. That's not long.
 
-We're here to help you get the most out of your Live Projects - they are the most effective way to get your abilities on show to prospective employers (via your GitHub profile) and they are really useful in giving you experience in technologies which are used by developers every day to work on products with a purpose.
+That's why we're putting on Workshops every Tuesday and Thursday evenings from 5pm until 8pm in the Shed. 
+
+Bring your laptop! 
+
+Each workshop has a main topic: we'll introduce it, point in the direction of the resources we have, and then let you work on your projects in that area. Most projects have commonalities, so you should aways find something of relevance. If not, come anyway; we're here, and will help you with whatever problems you have. 
+
+Here's our first set of workshops - we'll prepare more as we go:
+
+
+
+ 
 
 
 
