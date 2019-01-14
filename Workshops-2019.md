@@ -16,8 +16,7 @@ Here's our first set of workshops - we'll prepare more as we go:
 
 | Workshop                                         | What's in it? | Date     |
 | ------------------------------------------------ | ------------- | -------- |
-| Workshop: Do you know your project? Part 1       |               | 15/01/19 |
-| Workshop: Do you know your project? Part 2       |               | 17/01/19 |
+| Workshop: Do you know your project?              |               | 17/01/19 |
 | Workshop: Tour de Sourcecode                     |               | 22/01/19 |
 | Workshop: Mobile Applications: Ionic and Cordova |               | 24/01/19 |
 | Workshop: Single Page Web Applications           |               | 29/01/19 |
