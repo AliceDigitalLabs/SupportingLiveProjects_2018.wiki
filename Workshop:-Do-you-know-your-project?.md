@@ -21,7 +21,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
-1. **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.**
+* **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.**
    * Stand up, say hello, and let us know:
       1. How far you've got so far
       1. What's gone great
@@ -62,10 +62,10 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 
 The MVP is the product which you think you can get out with the time and resources you have.
 
-1. **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
+* **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
    1. Can you identify the MVP from these descriptions?
    1. What UI design would be **most easy** to realise the MVP? 
-   1. Use UI flows and sketches, to inform the...
+    1. Use UI flows and sketches, to inform the...
       1. User Stories
       1. Wireframes - prototype
 
