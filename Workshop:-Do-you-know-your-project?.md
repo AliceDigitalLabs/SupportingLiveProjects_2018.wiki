@@ -29,12 +29,12 @@ We're starting off with a good look at where you are now, and where you want to 
       1. What's gone badly
 
 
-* Is everyone in the team happy with what they are doing?*
+*Is everyone in the team happy with what they are doing?*
 
 1. Revisit Roles (15 mins)
    1. Do we have the right people doing the right things?
    1. PM, Tech Lead, User Advocate, Client Advocate
-   1. re-assign key roles if necessary
+   1. re-assign your roles if you need to
 
 *Now let's have a look at the project from a technical point of view.*   
 
