@@ -4,20 +4,22 @@ We're starting off with a good look at where you are now, and where you want to 
 
 ### How far we've got
 
-**Do you and your client yet have an agreement about what you are going to do?**
+*Do you and your client yet have an agreement about what you are going to do?*
 
 1. What's the brief (10 mins)?
    1. You've been working for some time on the project; look at the brief with your added experience.
    1. Take 10 minutes to look at the project brief. 
 
-**Do you know how much effort is available to your team?**   
+*Do you know how much effort is available to your team?* 
  
 1. Fill-in the effort_committment spreadsheet to find:
    1. How much effort has been spent
    1. How much effort is left
 (if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
 
-**Everybody is pretty much in the same boat - want some proof? Here we go then...!**
+### Where we are now
+
+*Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
 1. Where are we (30 mins)?
    1. Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.
@@ -26,18 +28,17 @@ We're starting off with a good look at where you are now, and where you want to 
       1. What's gone great
       1. What's gone badly
 
-### Where we are now
 
-**First, is everyone in the team happy with what they are doing?**
+* Is everyone in the team happy with what they are doing?*
 
 1. Revisit Roles (15 mins)
    1. Do we have the right people doing the right things?
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign key roles if necessary
 
-**Now let's have a look at the project from a technical point of view.**   
+*Now let's have a look at the project from a technical point of view.*   
 
-**Answer these questions - stick them in a Trello card, on your discussions board, so you can see them.**
+*Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them.*
 
 1. Do you know what technologies are required of your brief?
    1. Mobile?
