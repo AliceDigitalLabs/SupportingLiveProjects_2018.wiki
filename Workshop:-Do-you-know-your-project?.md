@@ -6,13 +6,13 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Do you and your client yet have an agreement about what you are going to do?*
 
-1. What's the brief (10 mins)?
+1. **What's the brief?**
    1. You've been working for some time on the project; look at the brief with your added experience.
    1. Take 10 minutes to look at the project brief. 
 
 *Do you know how much effort is available to your team?* 
  
-1. Fill-in the effort_committment spreadsheet to find:
+1. **Fill-in the effort_committment spreadsheet to find:**
    1. How much effort has been spent
    1. How much effort is left
 (if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
@@ -21,7 +21,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
-1. Where are we (30 mins)?
+1. **Where are we?**
    1. Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.
    1. Stand up, say hello, and let us know:
       1. How far you've got so far
@@ -31,7 +31,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Is everyone in the team happy with what they are doing?*
 
-1. Revisit Roles (15 mins)
+1. **Revisit Roles**
    1. Do we have the right people doing the right things?
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign your roles if you need to
@@ -40,21 +40,21 @@ We're starting off with a good look at where you are now, and where you want to 
 
 Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them.
 
-1. Do you know what technologies are required of your brief?
+1. **Do you know what technologies are required of your brief?**
    1. Mobile?
    1. Web App?
    1. Web Service?
    1. Mixture?
 
-1. Do you know who the end users are and what they are trying to accomplish?
+1. **Do you know who the end users are and what they are trying to accomplish?**
    1. state the main characters
    1. state the goals of these characters
 
-1. Do you know what the main components of your system are?
+1. **Do you know what the main components of your system are?**
     1. state the main components, 
     1. state how they interact (diagrams are good. Paper and pencil - take a photo, stick it on the card)
     
-1. Do you have any user-facing components?
+1. **Do you have any user-facing components?**
    1. state the main user-facing components
 
 ### Where we're going
@@ -63,7 +63,7 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 
 The MVP is the product which you think you can get out with the time and resources you have.
 
-1. Can you describe how the end user interacts with the user-facing components to accomplish their goal? 
+1. **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
    1. Can you identify the MVP from these descriptions?
    1. What UI design would be **most easy** to realise the MVP? 
    1. Use UI flows and sketches, to inform the...
