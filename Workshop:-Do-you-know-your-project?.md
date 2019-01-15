@@ -18,7 +18,7 @@ Here's a rough guide to what we'll be doing:
 **Everybody is pretty much in the same boat - want some proof? Here we go then...!**
 
 1. Where are we (30 mins)?
-   1. Each team's Client Advocate and one other gets 2 minutes to share there experiences with the workshop.
+   1. Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.
    1. Stand up, say hello, and let us know:
       1. How far you've got so far
       1. What's gone great
