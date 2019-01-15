@@ -13,6 +13,7 @@ Here's a rough guide to what we'll be doing:
 1. Fill-in the effort_committment spreadsheet to find:
    1. How much effort has been spent
    1. How much effort is left
+(if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
 
 **Everybody is pretty much in the same boat - want some proof? Here we go then...!**
 
