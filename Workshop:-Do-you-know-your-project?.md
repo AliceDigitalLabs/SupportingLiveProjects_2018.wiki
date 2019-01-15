@@ -65,7 +65,8 @@ The MVP is the product which you think you can get out with the time and resourc
 * **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
    1. Can you identify the MVP from these descriptions?
    1. What UI design would be **most easy** to realise the MVP? 
-    1. Use UI flows and sketches, to inform the...
+    1. Use UI flows and sketches, to inform the...   
+
       1. User Stories
       1. Wireframes - prototype
 
