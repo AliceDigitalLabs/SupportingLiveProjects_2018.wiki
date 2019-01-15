@@ -38,7 +38,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Now let's have a look at the project from a technical point of view.*   
 
-*Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them.*
+Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them.
 
 1. Do you know what technologies are required of your brief?
    1. Mobile?
@@ -72,10 +72,11 @@ The MVP is the product which you think you can get out with the time and resourc
 
 
 ### Wrapping up
-**At the end of the workshop things should be MUCH clearer to you than when you came in!** 
+
+*At the end of the workshop, things should be MUCH clearer to you than when you came in!*
 
 1. Does the description of your project fulfil the requirement of the MVP?
 1. Can you identify what is possible to get done?
    * Define Investigations to do
-1. If not, work on it until next time!
+1. If not, work on it until next time! Don't forget, you can always [come and see us](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Meetings).
 
