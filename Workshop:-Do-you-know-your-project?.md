@@ -60,7 +60,7 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 
 **Now, for the rest of the workshop, we'll be looking at what the Minimum Viable Product could be**    
 
-The MVP is the product which you think you can get out with the time and resources you have.
+*The MVP is the product which you think you can get out with the time and resources you have.*
 
 * **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
    1. Can you identify the MVP from these descriptions?
