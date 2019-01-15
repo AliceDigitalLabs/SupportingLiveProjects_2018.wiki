@@ -80,3 +80,8 @@ The MVP is the product which you think you can get out with the time and resourc
    * Define Investigations to do
 1. If not, work on it until next time! Don't forget, you can always [come and see us](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Meetings).
 
+## Resources
+* [ProfDev unit handbook](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1740885)
+* Install [Evolus Pencil](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Additional-Tools-from-Github#evolus-pencil) on a CMDT machine
+* [Live Projects Template]()
+* All The Prof Dev [Lab Content](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Prof-Dev-Labs-Content) 
