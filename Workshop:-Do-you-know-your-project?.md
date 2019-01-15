@@ -6,13 +6,13 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Do you and your client yet have an agreement about what you are going to do?*
 
-1. **What's the brief?**
+* **What's the brief?**
    1. You've been working for some time on the project; look at the brief with your added experience.
    1. Take 10 minutes to look at the project brief. 
 
 *Do you know how much effort is available to your team?* 
  
-1. **Fill-in the effort_committment spreadsheet to find:**
+* **Fill-in the effort_committment spreadsheet to find:**
    1. How much effort has been spent
    1. How much effort is left
 (if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
