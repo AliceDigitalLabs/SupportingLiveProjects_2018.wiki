@@ -4,7 +4,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 ### How far we've got
 
-*Do you and your client yet have an agreement about what you are going to do?*
+*Do you and your client yet have an agreement about what you are going to do?* [10](https://www.google.com/search?q=10+minute+timer)
 
 * **What's the brief?**
    1. You've been working for some time on the project; look at the brief with your added experience.
@@ -12,7 +12,7 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Do you know how much effort is available to your team?* 
  
-* **Fill-in the effort_committment spreadsheet to find:**
+* **Fill-in the effort_committment spreadsheet to find:** [10](https://www.google.com/search?q=10+minute+timer)
    1. How much effort has been spent
    1. How much effort is left
 (if you are unsure, take a guess. But err on the side of caution; it's OK to put 'none'!)
@@ -21,8 +21,8 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
-* **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.**
-   * Stand up, say hello, and let us know:
+* **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.** [30](https://www.google.com/search?q=30+minute+timer)
+   * Stand up, say hello, and let us know: [2](https://www.google.com/search?q=2+minute+timer) 
       1. How far you've got so far
       1. What's gone great
       1. What's gone badly
@@ -30,14 +30,14 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Is everyone in the team happy with what they are doing?*
 
-1. **Revisit Roles**
+1. **Revisit Roles** [15](https://www.google.com/search?q=15+minute+timer)
    1. Do we have the right people doing the right things?
    1. PM, Tech Lead, User Advocate, Client Advocate
    1. re-assign your roles if you need to
 
 *Now let's have a look at the project from a technical point of view.*   
 
-Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them.
+Answer these questions - stick them in a Trello card, on your **discussions** board, so you can see them. [30](https://www.google.com/search?q=15+minute+timer)
 
 1. **Do you know what technologies are required of your brief?**
    1. Mobile?
