@@ -5,8 +5,8 @@ Here's a rough guide to what we'll be doing:
 **Do you and your client yet have an agreement about what you are going to do?**
 
 1. What's the brief (10 mins)?
-   1. Take 10 minutes to look at the project brief for your project. 
    1. You've been working for some time on the project; look at the brief with your added experience.
+   1. Take 10 minutes to look at the project brief. 
 
 **Do you know how much effort is available to your team?**   
  
