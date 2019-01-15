@@ -1,5 +1,7 @@
 We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in.
 
+Here's a rough guide to what we'll be doing:
+
 **Do you and your client yet have an agreement about what you are going to do?**
 
 1. What's the brief (10 mins)?
