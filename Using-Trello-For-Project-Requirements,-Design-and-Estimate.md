@@ -93,7 +93,7 @@ The Tasks board is where things really come together.
 When the the design is complete, the Tech Lead and Project Manager need to get together to create the tasks which build its components.
 A Task describes work done to build a component, or part of a component, by a SINGLE person. It has an estimate in hours. Try to make sure a task is at least an hour and preferably more than 2, or you will have a crazy number of them!
 
-We use [Scrum For Trello](http://scrumfortrello.com/) help us.
+We use [Scrum For Trello](http://scrumfortrello.com/) to help us.
 
 We define a set of lists in the Tasks Board. Each represents a Sprint. We use the [budget](https://github.com/TheUrbanWild/WildLogging/tree/master/docs/budget) to help us work out how many sprints we can work. A sprint lasts 2 weeks, and finishes with a deliverable.
 
@@ -102,5 +102,11 @@ We order the tasks into sprints: tasks for foundation components go in first, fo
 Again, it's up to the [TechLead](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Setting-up-your-team) to audit the design, to make sure that each component is fulfilled by a set of tasks.
 
 Scrum For Trello will add up all the estimates for you, to a total. Compare this with your budget!
+
+### Gantt Charts
+We searched around for ages for something to help us schedule tasks, and none of the apps we looked at helped in the way we wanted them to, which is to help when we need them, and get the hell out of the way when we don't. So we didn't use them.
+
+Then we found [Ganttify](https://gntfy.us/chrome) which takes data from your Trello cards and builds a Gantt chart out of them, live, as though it was part of Trello. Article [here](https://blog.gantt-chart.com/gantt-chart-for-trello-browser-extension-now-available-c0adc36e4307). Try it; you won't be disappointed. 
+
 
  
