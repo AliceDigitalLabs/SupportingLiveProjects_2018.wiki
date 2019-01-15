@@ -1,8 +1,8 @@
 We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in.
 
-### Here's a rough guide to what we'll be doing:
+## Here's a rough guide to what we'll be doing:
 
-#### How far we've got
+### How far we've got
 
 **Do you and your client yet have an agreement about what you are going to do?**
 
@@ -26,7 +26,7 @@ We're starting off with a good look at where you are now, and where you want to 
       1. What's gone great
       1. What's gone badly
 
-#### Where we are now
+### Where we are now
 
 **First, is everyone in the team happy with what they are doing?**
 
@@ -56,7 +56,7 @@ We're starting off with a good look at where you are now, and where you want to 
 1. Do you have any user-facing components?
    1. state the main user-facing components
 
-#### Where we're going
+### Where we're going
 
 **Now, for the rest of the workshop, we'll be looking at what the Minimum Viable Product could be**    
 
@@ -70,7 +70,7 @@ The MVP is the product which you think you can get out with the time and resourc
       1. Wireframes - prototype
 
 
-##### Wrapping up
+### Wrapping up
 **At the end of the workshop things should be MUCH clearer to you than when you came in!** 
 
 1. Does the description of your project fulfil the requirement of the MVP?
