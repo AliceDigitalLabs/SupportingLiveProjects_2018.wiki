@@ -21,9 +21,8 @@ We're starting off with a good look at where you are now, and where you want to 
 
 *Everybody is pretty much in the same boat - want some proof? Here we go then...!*
 
-1. **Where are we?**
-   1. Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.
-   1. Stand up, say hello, and let us know:
+1. **Each team's Client Advocate and one other gets 2 minutes to share their experiences with the workshop.**
+   * Stand up, say hello, and let us know:
       1. How far you've got so far
       1. What's gone great
       1. What's gone badly
