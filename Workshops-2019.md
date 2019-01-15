@@ -22,7 +22,7 @@ Here's our first set of workshops - we'll prepare more as we go:
 | Workshop: Single Page Web Applications           |               | 29/01/19 |
 | Workshop: Creating RESTful APIs                  |               | 31/01/19 |
 | Workshop: Creating a Postgres Back-end           |               | 05/02/19 |
-| Showcase Event                                   |               | 21/03/19 |
+| Showcase Event                                   |               | 20/03/19 |
 
 
 
