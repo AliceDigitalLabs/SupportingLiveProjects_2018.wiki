@@ -77,7 +77,7 @@ The MVP is the product which you think you can get out with the time and resourc
 
 *At the end of the workshop, things should be MUCH clearer to you than when you came in!*
 
-1. Does the description of your project fulfil the requirement of the MVP?
+1. Does the description of your MVP fulfil the requirement of the brief?
 1. Can you identify what is possible to get done?
    * Define Investigations to do
 1. If not, work on it until next time! Don't forget, you can always [come and see us](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Meetings).
