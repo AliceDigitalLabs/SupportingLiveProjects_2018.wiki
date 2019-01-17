@@ -74,6 +74,12 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 * **Are the user stories and wireframes useful?**
    1. If you were designing a feature, would you need to ask lots of questions before you knew how it was meant to work?
 
+* **Why am I designing, when there is so little time left? - Shouldn't I get stuck into code??**
+   1. Designing is *still* about making mistakes and resolving them before you write code
+   1. Designing leads to a plan
+   1. Planning is the only way you can utilise everyone's effort
+   1. It doesn't have to take a long time. What are you doing at the weekend?
+
 ### Wrapping up
 
 *At the end of the workshop, things should be MUCH clearer to you than when you came in!*
