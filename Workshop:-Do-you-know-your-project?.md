@@ -1,3 +1,6 @@
+# 5pm to 8pm in The Shed Main Room!
+
+
 We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in.
 
 ## Here's a rough guide to what we'll be doing:
