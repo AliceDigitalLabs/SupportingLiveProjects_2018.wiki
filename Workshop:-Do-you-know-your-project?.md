@@ -1,6 +1,6 @@
 # 5pm to 8pm in [The Shed](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/The-Shed) Main Room
 
-(See the [schedule](Workshops 2019))
+(See the [schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019))
 
 We're starting off with a good look at where you are now, and where you want to be, with how much you're prepared to do, thrown in. 
 
