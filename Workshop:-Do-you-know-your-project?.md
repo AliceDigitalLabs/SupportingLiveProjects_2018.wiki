@@ -65,9 +65,10 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
 * **Can you describe how the end user interacts with the user-facing components to accomplish their goal?** 
    1. Can you identify the MVP from these descriptions?
    1. What UI design would be **most easy** to realise the MVP? 
-      1. Use UI flows and sketches1. 
+      1. Use UI flows and sketches 
+      1. Use *ONLY* UI components you *know* come with the tools you're using ([AngularJS](https://docs.angularjs.org/tutorial/step_00) / [Ionic1](https://ionicframework.com/docs/v1/getting-started/))
    1. Write:
-      1. User Stories
+      1. [User Stories](https://github.com/CMDT/LiveProjectsTemplate/tree/master/documentation/wireframes/evolus_pencil/alice_template)
       1. Wireframes - prototype
 
 * **Are the user stories and wireframes useful?**
