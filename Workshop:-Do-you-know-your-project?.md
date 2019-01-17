@@ -78,7 +78,7 @@ Answer these questions - stick them in a Trello card, on your **discussions** bo
       1. Wireframes - prototype
 
 * **Are the user stories and wireframes useful?**
-   1. If you were designing a feature, would you need to ask lots of questions before you knew how it was meant to work?
+   1. If you were designing / coding a feature, would you need to ask lots of questions before you knew how it was meant to work?
 
 * **"Why am I designing, when there is so little time left? - Shouldn't I get stuck into code??"**
    1. Designing is *still* about making mistakes and resolving them before you write code
