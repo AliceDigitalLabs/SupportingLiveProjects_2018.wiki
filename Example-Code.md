@@ -43,9 +43,6 @@ Here's the [source code](https://github.com/aliceliveprojects/little_scroll) for
 You can find it demoed here: https://theurbanwildtest.github.io/  
 And the source code here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io  
 
-#### Mobile App
-see the source code for the mobile app here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io/tree/master/Docs
-
 ### QR Scanning
 Scan a QR Code to a string, with these cross platform sample apps:
 #### Web Application
