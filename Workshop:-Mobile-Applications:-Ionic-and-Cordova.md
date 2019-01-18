@@ -11,7 +11,7 @@ This workshop will concentrate on the Android side of the build system. We only 
 
 ## Here's a rough guide to what we'll be doing:
 
-**Goal:** Building and debugging LittleList using an Android device and VisualStudio Code
+**Goal:** Building and debugging [LittleList](https://github.com/AliceDigitalLabs/little_list) using an Android device and VisualStudio Code
 
 ### Installations
 We'll go through the process of setting up your development system, whether it's a mac or a pc.
