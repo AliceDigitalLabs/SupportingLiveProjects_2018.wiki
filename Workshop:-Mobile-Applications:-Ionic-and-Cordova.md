@@ -44,7 +44,7 @@ Again, Trello board for problems and fixes.
 ### Deploying and debugging LittleList
 Once LittleList is installed on the device, we'll use VisualStudio Code to set breakpoints, and step through the code:
 
-Sightseeing Ionic - we'll be looking at how LittleList illustrates fundamental paradigms
+Sightseeing Ionic - we'll be looking at how LittleList illustrates fundamental paradigms of [Ionic Framework V1](https://ionicframework.com/docs/v1/getting-started/) and [AngularJS](https://docs.angularjs.org/tutorial/step_00)
    * Entry points
    * Modules, Views, Controllers and Services
    * Code and File Structure
