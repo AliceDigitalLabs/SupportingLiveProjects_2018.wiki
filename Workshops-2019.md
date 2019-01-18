@@ -17,7 +17,7 @@ Here's our first set of workshops - we'll prepare more as we go:
 | Workshop                                         | What's in it? | Date     |
 | ------------------------------------------------ | ------------- | -------- |
 | Workshop: Do you know your project?              |    [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Do-you-know-your-project%3F)           | 17/01/19 |
-| Workshop: Tour de Sourcecode                     |               | 22/01/19 |
+| Workshop: Mobile Applications: Ionic and Cordova |               | 22/01/19 |
 | Workshop: Mobile Applications: Ionic and Cordova |               | 24/01/19 |
 | Workshop: Single Page Web Applications           |               | 29/01/19 |
 | Workshop: Creating RESTful APIs                  |               | 31/01/19 |
