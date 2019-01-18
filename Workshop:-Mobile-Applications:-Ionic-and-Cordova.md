@@ -5,7 +5,7 @@
 To get the best out of your team, everyone needs to know how the tools work. 
 In this workshop, we'll be taking you through the set-up of your own machine with the tools you need to develop your mobile project.
 
-**DON'T FORGET TO BRING YOUR OWN LAPTOP and an ANDROID device**
+**DON'T FORGET TO BRING YOUR OWN LAPTOP (Mac or PC) an ANDROID device, and a MICRO USB CABLE**
 
 This workshop will concentrate on the Android side of the build system. We only have 3 hours, and this is the best way of reducing the complexity enough to ensure we all get through.
 
