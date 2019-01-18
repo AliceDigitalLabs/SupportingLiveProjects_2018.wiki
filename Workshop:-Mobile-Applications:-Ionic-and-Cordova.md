@@ -3,7 +3,7 @@
 (See the [schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019))
 
 To get the best out of your team, everyone needs to know how the tools work. 
-In this workshop, we'll be taking you through the set-up of your own machine with the tools you need to develop your mobile project.
+In this workshop, we'll be taking you through the set-up of your own machine with the tools you need to develop your MOBILE project, using Ionic Framework V1.
 
 **DON'T FORGET TO BRING YOUR OWN LAPTOP (Mac or PC) an ANDROID device, and a MICRO USB CABLE**
 
