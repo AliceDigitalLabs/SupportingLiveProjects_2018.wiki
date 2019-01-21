@@ -22,7 +22,11 @@ Since we're installing on Windows, take a look at the 'Windows note on Java, And
 
 ### Install the Java JDK
 
-Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova.
+1. Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova. Note: We like to install to path which DON'T have spaces in their folder names. We're installing to 
+```bash
+c:/java/jdks
+```
+
 
 
 
