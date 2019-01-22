@@ -121,7 +121,19 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
    ```
    ... it avoids having spaces in the path.
 1. Once installed, allow Android Studio to run, and let it install its default set of tools and SDKs.
-1. **Use Android's SDK Manager to accept the License on the SDKs**
+
+#### **Use Android's SDK Manager to choose the correct SDK**
+Our target SDK for Little List is Lollipop (5.1)
+
+1. Fire-up Android Studio
+1. On the front page, you'll see a 'gear' icon, with the label 'configure'. Press this, and choose 'SDK Manager from the drop-down'
+1. In the SDK Manager, you can see a list of all the SDKs available. 
+1. DESELECT the default SDK
+1. SELECT 5.1 Lollipop
+1. Choose to Apply these changes.
+1. You will be presented with a choice to ACCEPT the licenses. Accept the licenses.
+
+
 
 ### Node.JS
 #### Installation
