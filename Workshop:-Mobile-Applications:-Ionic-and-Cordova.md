@@ -20,7 +20,6 @@ We'll go through the process of setting up your development system, whether it's
 2. MS Visual Studio Code
 3. JDK
 4. Android Studio
-5. Chocolately / Brew
 6. Node and Npm
 7. Ionic and Cordova
 
@@ -29,6 +28,11 @@ We're very dependent on download speeds and the state of everyone's machines, so
 If you have already installed your development environment, now is a really good time to get some positive karma; come and help your teams get through the pain!
 
 We'll work with a Trello board on the big monitors, so we can jot down common problems and - hopefully - their solutions.
+
+### If you have Windows 10:
+
+Find to How-To, right [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Ionic-and-Cordova-on-Win-10)
+
 
 ### Building LittleList
 
