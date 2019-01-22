@@ -22,7 +22,7 @@ Since we're installing on Windows, take a look at the 'Windows note on Java, And
 
 ### Install the Java JDK
 
-#### Install to C:/java
+#### Install to C:\java
 Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova. 
 
 We like to install to path which DON'T have spaces in their folder names. 
@@ -113,7 +113,6 @@ If you don't:
 ### Android Studio
 Google used to distribute its SDK tools independently of the IDE. But now it doesn't. Now you have to have all of it.
 #### Installation
-
 1. Download from [here](https://developer.android.com/studio/)
 1. Run the downloaded .exe
 1. When prompted, install to:
@@ -121,6 +120,8 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
    C:\android\android_studio
    ```
    ... it avoids having spaces in the path.
+1. Once installed, allow Android Studio to run, and let it install its default set of tools and SDKs.
+
 
 
 
