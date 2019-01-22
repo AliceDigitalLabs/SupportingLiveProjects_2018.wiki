@@ -50,11 +50,12 @@ Use the Windows 10 utility to set environment variables:
    1. change the enrvironment variable **PATH**:
       * in this case, add `%JAVA_HOME%/bin`
 
-#### Check the environment varaibles
+#### Check the environment variables
 
-Use the Windows Command Prompt utility to check:
-   1. go to the start bar, and search for `cmd`. Choose 'Command Prompt'.
-   1. In the Command Prompt, type
+Use the Windows Command Prompt utility to check.
+
+Go to the start bar, and search for `cmd`. Choose 'Command Prompt'.
+In the Command Prompt, type
    ```bash
    echo %PATH%
    ```
@@ -62,8 +63,8 @@ Use the Windows Command Prompt utility to check:
    ```bash
    echo %JAVA_HOME%
    ```
-   Check the values are as you expect.
-   1. Now type
+Check the values are as you expect.
+Type
    ```bash
    java -version
    ```
