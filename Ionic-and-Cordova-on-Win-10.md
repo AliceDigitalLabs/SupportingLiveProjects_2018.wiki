@@ -145,7 +145,56 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
    ```bash
    v10.15.0
    ```
+### Python
+You'll need to install Python 2.7, so that npm can build some dependencies of your project.
+#### Installation
+
+1. In a browser, go to: https://www.python.org/downloads/. Find the latest 2.7 release. Ours is [2.7.15](https://www.python.org/downloads/release/python-2715/). Download it.
+1. The python MSI should take care of the installation for you, and will install to:
+   ```bash
+   C:\Python27
+   ```
+1. Once downloaded, add this to your PATH environment variable.
+
+#### Check
+In a new Command Prompt, type:
+```bash
+python --version
+```
+you should get something like:
+```
+Python 2.7.15
+```
    
+### MS Build Tools
+Make sure you do this step, even if you have MS Visual Studio installed. The reason is that there is a NodeJS dependency on version 2.0 of the MS Build tools.
+
+#### Installation
+
+1. In the Windows 10 search bar, type cmd
+1. On the suggestion 'Command Prompt', right click, and choose 'As Administrator'
+1. In the new Command Prompt, run the following command
+   ```
+   npm install --global --production windows-build-tools
+   ```
+1. The result will spawn several MS Visual Studio installers (check the task manager), which will install all necessary build tools.
+1. It takes about 10 minutes to complete, and the output is a bit ambiguous, but it will finish with the following: 
+   ```bash
+---------- Visual Studio Build Tools ----------
+2019-01-22T15:23:00 : Verbose : Calling SetupEngine.Installer.EvaluateInstallParameters. [channelId: VisualStudio.15.Release, productId: Microsoft.VisualStudio.Product.BuildTools, installationPath: 'C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools', languages: 'en-US' selectedPackageReferences.length: 13]
+---------- Visual Studio Build Tools ----------
+Successfully installed Visual Studio Build Tools.
+------------------- Python --------------------
+Python 2.7.15 is already installed, not installing again.
+
+Now configuring the Visual Studio Build Tools..
+
+All done!
+
++ windows-build-tools@5.1.0
+added 145 packages from 98 contributors in 1031.859s
+  ```
+More information [here](https://www.npmjs.com/package/windows-build-tools). 
 
 ### Ionic and Cordova
 
@@ -212,6 +261,27 @@ Now we'll clone the projects we want to use.
    cd C:\Users\DigitalLabs\Documents\GitHub\little_list
    ```
    ... hit return to go to the root of your project.
+1. Now go to the root of the little_list code. Type:
+   ```
+   cd .\little_list\code\little_list
+   ```
+#### Prepare the code
+Like all projects in GitHub, little_list has a .gitignore file, which tells the Git clinet not to check in the binary files of the project, whgich are generate as part of the build process. This is a pretty standard file, which we got from [here](https://github.com/ionic-team/ionic/blob/master/.gitignore) use it in your next project.
+Because of the .gitignore file, the source code comes to us in a pretty basic state; it needs to be prepared.
+
+#### javascript
+The javascript part of our cross-platform application needs a whole load of dependencies, which are stored in the project's package.json file. This is read, and the dependencies installed into `./node_modules`.
+
+1. In the command prompt (at the root of the source code) type:
+   ```bash
+   npm install
+   ```
+   ... you'll find the node package manager goes away and gets all the dependencies (note: you need internet)
+
+
+ 
+
+
 
 
   
