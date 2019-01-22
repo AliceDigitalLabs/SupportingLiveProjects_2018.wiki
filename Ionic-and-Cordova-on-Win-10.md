@@ -229,6 +229,12 @@ We're nearly there - Cordova is the part of the tool-chain which creates native 
    You have been opted out of telemetry. To change this, run: cordova telemetry on.
    8.1.2 (cordova-lib@8.1.1)
    ```
+1. you will need to add the ionic v1 toolkit  package to the ionic CLI:
+(little_list is an ionic v1 project (yes, we're still using ionic v1 and angularjs. BECAUSE.))
+At the Command Prompt, type:
+   ```
+   npm i -D @ionic/v1-toolkit
+   ```
 
 ### Source code
 Now we'll clone the projects we want to use.
@@ -276,7 +282,19 @@ The javascript part of our cross-platform application needs a whole load of depe
    ```bash
    npm install
    ```
-   ... you'll find the node package manager goes away and gets all the dependencies (note: you need internet)
+   ... you'll find the node package manager goes away and gets all the dependencies.
+   ... it will attempt to do a native build of some of them, and this is where you WILL need the ntive build tools we installed earlier.
+
+#### Platform
+
+1. Time to add native capability to the project. 
+1. At the Command Prompt, type:
+   ```bash
+   ionic cordova platform add android
+   ```
+1. This will attempt to install the e
+ 
+
 
 
  
