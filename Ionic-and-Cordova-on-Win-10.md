@@ -26,17 +26,17 @@ Since we're installing on Windows, take a look at the 'Windows note on Java, And
 Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova. 
 
 We like to install to path which DON'T have spaces in their folder names. 
-The installation likes to put things in `C:/Program Files/` We don't like that, because it messes up command-line stuff -  you have to remember to put all paths in quotes. Ugh.
+The installation likes to put things in `C:\Program Files\` We don't like that, because it messes up command-line stuff -  you have to remember to put all paths in quotes. Ugh.
 
 Install the Java Development Kit (JDK) to:
 
 ```bash
-C:/java/jdk1.8.0_202
+C:\java\jdk1.8.0_202
 ```
 
 and the Java Runtime Environment (JRE) to: 
 ```bash
-C:/java/jre1.8.0_202
+C:\java\jre1.8.0_202
 ``` 
 
 #### Create environment variables
@@ -46,9 +46,9 @@ Use the Windows 10 utility to set environment variables:
    1. choose to set environment variable for your user account.
    1. create the environment variable **JAVA_HOME**:
    1. set the value to the root folder where the Java JDK was installed.
-      * in this case: `C:/java/jdk1.8.0_202`
-   1. change the enrvironment variable **PATH**:
-      * in this case, add `%JAVA_HOME%/bin`
+      * in this case: `C:\java\jdk1.8.0_202`
+   1. change the environment variable **PATH**:
+      * in this case, add `%JAVA_HOME%\bin`
 
 #### Check the environment variables
 
@@ -75,5 +75,37 @@ java version "1.8.0_202"
 Java(TM) SE Runtime Environment (build 1.8.0_202-b08)
 Java HotSpot(TM) 64-Bit Server VM (build 25.202-b08, mixed mode)
    ```
-   
+
+### Apache Ant
+
+#### Installation
+1. Download the .zip from [here](http://ant.apache.org/bindownload.cgi).
+   * you can install the 1.10.x, because we just installed Java8
+1. Extract the .zip
+1. Move the top folder in the zip to `c:\` 
+1. Update your PATH to include the bin folder in that folder. 
+
+For example
+```bash
+C:\apache-ant-1.10.5\bin
+```   
+#### Check
+Type the following into a command prompt:
+```bash
+ant -version
+```
+
+You should get something like:
+```
+Apache Ant(TM) version 1.10.5 compiled on July 10 2018
+```
+
+If you don't:
+
+1. Check that you don't have a space between entries in in your PATH variable. Each entry should begin directly after the ';'
+1. Close the CMD window, and use a new one. CMD loads its environment variables at the start, and does not update them when you change them.
+
+
+
+
 
