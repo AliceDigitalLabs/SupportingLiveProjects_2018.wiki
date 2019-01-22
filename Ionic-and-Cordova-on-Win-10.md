@@ -122,6 +122,33 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
    ... it avoids having spaces in the path.
 1. Once installed, allow Android Studio to run, and let it install its default set of tools and SDKs.
 
+### Node.JS
+#### Installation
+1. Download the LTS version of Node.JS, from [here](https://nodejs.org/en/)
+1. Run the installer
+1. Install to 
+   ```bash
+   c:\nodejs
+   ```
+   ... it avoids having spaces in the path
+1. installation of node, npm and setting environment variables should be sorted for you by the installer
+#### Check
+1. In a new command prompt, type the following:
+   ```bash
+   npm --version
+   ```
+   you should get:
+   ```bash
+   6.4.1
+   ```
+1. and then type:
+   ```bash
+   v10.15.0
+   ```
+   
+
+### Ionic and Cordova
+
 
 
 
