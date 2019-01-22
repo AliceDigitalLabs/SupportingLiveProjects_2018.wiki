@@ -121,6 +121,7 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
    ```
    ... it avoids having spaces in the path.
 1. Once installed, allow Android Studio to run, and let it install its default set of tools and SDKs.
+1. **Use Android's SDK Manager to accept the License on the SDKs**
 
 ### Node.JS
 #### Installation
@@ -144,6 +145,10 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
 1. and then type:
    ```bash
    v10.15.0
+   ```
+1. if you've installed a version of NodeJS >= 10 then type:
+   ```
+    npm install natives
    ```
 ### Python
 You'll need to install Python 2.7, so that npm can build some dependencies of your project.
@@ -293,7 +298,8 @@ The javascript part of our cross-platform application needs a whole load of depe
    ```bash
    ionic cordova platform add android
    ```
-1. This will attempt to install the e
+1. This will attempt to generate the underlying project code. 
+
  
 
 
