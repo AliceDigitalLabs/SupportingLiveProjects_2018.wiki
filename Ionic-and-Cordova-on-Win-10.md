@@ -209,6 +209,12 @@ We're nearly there - Cordova is the part of the tool-chain which creates native 
    ```bash
    npm install -g ionic
    ```
+1. you will need to add the ionic v1 toolkit  package to the ionic CLI:
+(little_list is an ionic v1 project (yes, we're still using ionic v1 and angularjs. BECAUSE.))
+At the Command Prompt, type:
+   ```
+   npm i -D @ionic/v1-toolkit
+   ```
 #### Check
 1. In the command prompt, type the following:
    ```
@@ -229,12 +235,7 @@ We're nearly there - Cordova is the part of the tool-chain which creates native 
    You have been opted out of telemetry. To change this, run: cordova telemetry on.
    8.1.2 (cordova-lib@8.1.1)
    ```
-1. you will need to add the ionic v1 toolkit  package to the ionic CLI:
-(little_list is an ionic v1 project (yes, we're still using ionic v1 and angularjs. BECAUSE.))
-At the Command Prompt, type:
-   ```
-   npm i -D @ionic/v1-toolkit
-   ```
+
 
 ### Source code
 Now we'll clone the projects we want to use.
