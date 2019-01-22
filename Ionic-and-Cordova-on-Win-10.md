@@ -48,4 +48,4 @@ Use the Windows 10 utility to set environment variables:
    1. set the value to the root folder where the Java JDK was installed.
       * in this case: `C:/java/jdk1.8.0_202`
    1. change the enrvironment variable **PATH**:
-      * in this case, add `%JAVA_HOME%/bin
+      * in this case, add `%JAVA_HOME%/bin`
