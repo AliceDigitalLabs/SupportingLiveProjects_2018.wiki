@@ -1,4 +1,4 @@
-In this example, we're setting up an Ionic / Cordova development system on a fresh Windows 10 'Express' install, on Oracle Virtual Box, running on a MacPro, High Sierra.
+In this example, we're setting up an Ionic / Cordova development system on a fresh Windows 10 'Express' install, on Oracle Virtual Box, running on a MacPro, High Sierra. We've installed the Oracle VirtualBox Guest Additions Image. Plus an automatic update. Meh.
 
 
 ## Prerequisites
@@ -63,4 +63,12 @@ Use the Windows Command Prompt utility to check:
    echo %JAVA_HOME%
    ```
    Check the values are as you expect.
+   1. Now type
+   ```bash
+   java -version
+   ```
+   You should get something like:
+   ```
+   ```
+   
 
