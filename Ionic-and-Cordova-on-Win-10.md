@@ -204,7 +204,21 @@ Now we'll clone the projects we want to use.
 1. Click 'Clone'.
 1. GitHub Desktop will download the repo for you.
 1. GitHub Desktop will offer to 'Show in Explorer`. Select this option, and bring up an explorer window.
-1. 
+1. In Explorer, select the path from the address bar, and copy it.
+1. Bring up a command window. Type the following:
+   ```bash
+   cd 
+   ```
+   note the space!
+1. Now paste the clipboard. We get:
+   ```
+   cd C:\Users\DigitalLabs\Documents\GitHub\little_list
+   ```
+   ... hit return to go to the root of your project.
+
+
+  
+
 
 
 
