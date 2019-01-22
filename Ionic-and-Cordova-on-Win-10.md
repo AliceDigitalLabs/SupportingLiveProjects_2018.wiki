@@ -179,7 +179,7 @@ Make sure you do this step, even if you have MS Visual Studio installed. The rea
    ```
 1. The result will spawn several MS Visual Studio installers (check the task manager), which will install all necessary build tools.
 1. It takes about 10 minutes to complete, and the output is a bit ambiguous, but it will finish with the following: 
-   ```bash
+```bash
 ---------- Visual Studio Build Tools ----------
 2019-01-22T15:23:00 : Verbose : Calling SetupEngine.Installer.EvaluateInstallParameters. [channelId: VisualStudio.15.Release, productId: Microsoft.VisualStudio.Product.BuildTools, installationPath: 'C:\Program Files (x86)\Microsoft Visual Studio\2017\BuildTools', languages: 'en-US' selectedPackageReferences.length: 13]
 ---------- Visual Studio Build Tools ----------
@@ -190,10 +190,10 @@ Python 2.7.15 is already installed, not installing again.
 Now configuring the Visual Studio Build Tools..
 
 All done!
-
+ 
 + windows-build-tools@5.1.0
 added 145 packages from 98 contributors in 1031.859s
-  ```
+```
 More information [here](https://www.npmjs.com/package/windows-build-tools). 
 
 ### Ionic and Cordova
