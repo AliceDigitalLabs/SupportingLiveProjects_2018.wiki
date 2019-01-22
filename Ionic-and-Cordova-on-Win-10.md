@@ -181,4 +181,31 @@ We're nearly there - Cordova is the part of the tool-chain which creates native 
    8.1.2 (cordova-lib@8.1.1)
    ```
 
+### Source code
+Now we'll clone the projects we want to use.
+
+#### Clone LittleList
+
+1. Run GitHub Desktop. Check you are signed-in.
+1. In the Chrome browser, go to:
+   ```bash
+   https://github.com/aliceliveprojects/little_list
+   ```
+1. On this page, you'll see the 'code' tab. Click on it.
+1. Now you'll see the  'Clone or Download' button. Click on it.
+1. Choose the option to add the URL to the clip-board.
+1. In Github Desktop, choose 'Clone a repository from the internet'.
+1. In the dialog which pops up, make **SURE** you are in the URL tab.
+1. Paste the URL from the clipboard, and allow Github Desktop to set the correct download directory for you.
+   We get:
+   ```bash
+   C:\Users\DigitalLabs\Documents\GitHub\little_list
+   ```
+1. Click 'Clone'.
+1. GitHub Desktop will download the repo for you.
+1. GitHub Desktop will offer to 'Show in Explorer`. Select this option, and bring up an explorer window.
+1. 
+
+
+
 
