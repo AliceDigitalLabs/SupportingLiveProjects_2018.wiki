@@ -49,3 +49,18 @@ Use the Windows 10 utility to set environment variables:
       * in this case: `C:/java/jdk1.8.0_202`
    1. change the enrvironment variable **PATH**:
       * in this case, add `%JAVA_HOME%/bin`
+
+#### Check the environment varaibles
+
+Use the Windows Command Prompt utility to check:
+   1. go to the start bar, and search for `cmd`. Choose 'Command Prompt'.
+   1. In the Command Prompt, type
+   ```bash
+   echo %PATH%
+   ```
+   and
+   ```
+   echo %JAVA_HOME%
+   ```
+   Check the values are as you expect.
+
