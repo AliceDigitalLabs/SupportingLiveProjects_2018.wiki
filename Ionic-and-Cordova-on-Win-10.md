@@ -54,7 +54,8 @@ Use the Windows 10 utility to set environment variables:
 
 Use the Windows Command Prompt utility to check.
 
-Go to the start bar, and search for `cmd`. Choose 'Command Prompt'.
+Go to the start bar, and search for `cmd`.  
+Choose 'Command Prompt'.  
 In the Command Prompt, type
    ```bash
    echo %PATH%
