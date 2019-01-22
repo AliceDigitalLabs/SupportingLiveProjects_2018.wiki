@@ -132,8 +132,7 @@ Our target SDK for Little List is Lollipop (5.1)
 1. SELECT 5.1 Lollipop
 1. Choose to Apply these changes.
 1. You will be presented with a choice to ACCEPT the licenses. Accept the licenses.
-
-
+1. Allow the SDK to install (takes a while!)
 
 ### Node.JS
 #### Installation
