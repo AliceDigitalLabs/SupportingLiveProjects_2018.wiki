@@ -310,6 +310,25 @@ The javascript part of our cross-platform application needs a whole load of depe
    ionic cordova platform add android
    ```
 1. This will attempt to generate the underlying project code. 
+1. At this point, all should be OK, and the command should complete with a few warnings.
+
+#### Build
+
+1. Now we're going to go for a build.
+1. At the Command Prompt, type:
+   ```bash
+   ionic cordova build android
+   ```
+1. The build process should run, and complete:
+```
+BUILD SUCCESSFUL in 2m 29s
+46 actionable tasks: 46 executed
+Built the following apk(s):
+        C:\Users\DigitalLabs\Documents\GitHub\little_list\little_list\code\little_list\platforms\android\app\build\outputs\apk\debug\app-debug.apk
+```
+
+... stay tuned - we'll be adding a deployment to a device in just a tick...
+
 
  
 
