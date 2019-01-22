@@ -161,7 +161,24 @@ We're nearly there - Cordova is the part of the tool-chain which creates native 
    npm install -g ionic
    ```
 #### Check
-
-
+1. In the command prompt, type the following:
+   ```
+   ionic --version
+   ```
+   you should get a response like:
+   ```
+   4.8.0
+   ```
+1. In the command prompt, type the following:
+   ```
+   cordova --version
+   ```
+   you should get a response like:
+   ```cmd
+   ? May Cordova anonymously report usage statistics to improve the tool over time? No
+   
+   You have been opted out of telemetry. To change this, run: cordova telemetry on.
+   8.1.2 (cordova-lib@8.1.1)
+   ```
 
 
