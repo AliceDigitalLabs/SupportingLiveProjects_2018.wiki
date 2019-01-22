@@ -59,7 +59,7 @@ Use the Windows Command Prompt utility to check:
    echo %PATH%
    ```
    and
-   ```
+   ```bash
    echo %JAVA_HOME%
    ```
    Check the values are as you expect.
