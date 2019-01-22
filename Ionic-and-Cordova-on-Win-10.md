@@ -149,6 +149,19 @@ Google used to distribute its SDK tools independently of the IDE. But now it doe
 
 ### Ionic and Cordova
 
+We're nearly there - Cordova is the part of the tool-chain which creates native mobile apps to hold a webview. This houses the cross-platform javascript. Cordova is also responsible for managing and building platform-specific plugins, which add functionality and make it available via browser extensions.
+
+#### Installation
+1. In a new Command Prompt, type the following
+   ```bash
+   npm install -g cordova
+   ```
+1. Now type:
+   ```bash
+   npm install -g ionic
+   ```
+#### Check
+
 
 
 
