@@ -22,24 +22,30 @@ Since we're installing on Windows, take a look at the 'Windows note on Java, And
 
 ### Install the Java JDK
 
-1. Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova. Note: We like to install to path which DON'T have spaces in their folder names. We're installing to 
+#### Install to C:/java
+Install the most recent [Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (NOT just the JRE), JDK 9 is NOT currently (2017.12) supported by Cordova. 
+
+We like to install to path which DON'T have spaces in their folder names. 
+The installation likes to put things in `C:/Program Files/` We don't like that, because it messes up command-line stuff -  you have to remember to put all paths in quotes. Ugh.
+
+Install the Java Development Kit (JDK) to:
+
 ```bash
-c:/java/jdks
+C:/java/jdk1.8.0_202
 ```
 
+and the Java Runtime Environment (JRE) to: 
+```bash
+C:/java/jre1.8.0_202
+``` 
 
+#### Create environment variables
 
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
+Use the Windows 10 utility to set environment variables:
+   1. go to the start bar, and search for 'environment'. 
+   1. choose to set environment variable for your user account.
+   1. create the environment variable **JAVA_HOME**:
+   1. set the value to the root folder where the Java JDK was installed.
+      * in this case: `C:/java/jdk1.8.0_202`
+   1. change the enrvironment variable **PATH**:
+      * in this case, add `%JAVA_HOME%/bin
