@@ -110,7 +110,10 @@ If you don't:
 1. Check that you don't have a space between entries in in your PATH variable. Each entry should begin directly after the ';'
 1. Close the CMD window, and use a new one. CMD loads its environment variables at the start, and does not update them when you change them.
 
-
+### Android Studio
+#### Installation
+Google used to distribute its SDK tools independently of the IDE. But now it doesn't. Now you have to have all of it.
+So, download from [here](https://developer.android.com/studio/)
 
 
 
