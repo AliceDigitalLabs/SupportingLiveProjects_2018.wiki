@@ -111,9 +111,16 @@ If you don't:
 1. Close the CMD window, and use a new one. CMD loads its environment variables at the start, and does not update them when you change them.
 
 ### Android Studio
-#### Installation
 Google used to distribute its SDK tools independently of the IDE. But now it doesn't. Now you have to have all of it.
-So, download from [here](https://developer.android.com/studio/)
+#### Installation
+
+1. Download from [here](https://developer.android.com/studio/)
+1. Run the downloaded .exe
+1. When prompted, install to:
+   ```
+   C:\android\android_studio
+   ```
+   ... it avoids having spaces in the path.
 
 
 
