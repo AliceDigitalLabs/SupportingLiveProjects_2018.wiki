@@ -84,15 +84,15 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.202-b08, mixed mode)
 1. Extract the .zip
 1. Move the top folder in the zip to `c:\` 
 1. Update your PATH to include the bin folder in that folder. 
-1. For example
-```bash
-C:\apache-ant-1.10.5\bin
-```
+   * For example
+     ```bash
+     C:\apache-ant-1.10.5\bin
+     ```
 1. Add the environment variable `ANT_HOME`, to be the root folder of the installation
-1. For example
-```bash
-C:\apache-ant-1.10.5
-```
+   * For example
+      ```bash
+      C:\apache-ant-1.10.5
+      ```
    
 #### Check
 Type the following into a command prompt:
