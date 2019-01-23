@@ -420,15 +420,34 @@ There are lots of ways of debugging applications written with the Cordova toolch
 Debugging with the browser is very convenient, but you need to use Chrome for Android devices, and Safari for iOS devices. The downside is that it doesn't integrate very well with your coding environment. Visual Studio has many tools for helping with Cordova development, but it tends to wrap everything in its own project format.
 We've found Visual Studio Code gives us the right combination:
 
+##### Cordova Tools
 1. Run a new instance of Visual Studio Code
 1. Install the VS Code Extension ['Cordova Tools'](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)
 1. You'll need to re-load VS Code for the changes to take effect.
+
+##### The editor
 1. Use VS Code to open the root directory of the little_list Cordova project 
    * that's the directory which has the `package.json` file
-1. Click on the 'Explorer' icon in VSCode. You can see:
+1. Click on the 'Explorer' icon in VSCode's toolbar. You can see:
    * little_list - file tree, nicely colour coded according to file type
-1. Use the file browser to take you open the following file
+1. Use the file tree to open the following file
    * `<root>\www\js\app_specific\events\events.service.js`
+
+##### Outline view
+1. In the 'Explorer' pane, you can see
+   * 'Outline' - this is a symbolic view of all the items in that file; functions, variables, etc. Useful!
+1. Use the Outline view to find the function `createDummyEvents`
+
+##### Breakpoints
+1. In the editor pane, you'll find you can click on the left-hand side, to create a break-point in the function `createDummyEvents`
+
+##### Run the App
+1. Click on the 'Debug' icon in VS Code's toolbar. 
+   * You get the 'Debug' Pane being displayed.
+   * You can see a Green 'play' arrow at the top, with a drop-down, next to it. The default is 'Run Android on device'.
+1. Press the play button to start a debug session
+
+
  
 
 
