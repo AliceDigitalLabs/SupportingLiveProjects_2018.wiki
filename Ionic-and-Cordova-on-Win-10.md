@@ -387,7 +387,7 @@ List of devices attached
 
 You're ready to deploy to device!
 
-### Deploy
+#### Deploy
 
 In the command prompt, type:
 ```
@@ -411,6 +411,27 @@ Package name: io.ionic.starter
 LAUNCH SUCCESS
 ```
 
+### Debug
+There are lots of ways of debugging applications written with the Cordova toolchain:
+1. Use the browser
+1. Use Visual Studio Code
+1. Use Visual Studio
 
+Debugging with the browser is very convenient, but you need to use Chrome for Android devices, and Safari for iOS devices. The downside is that it doesn't integrate very well with your coding environment. Visual Studio has many tools for helping with Cordova development, but it tends to wrap everything in its own project format.
+We've found Visual Studio Code gives us the right combination:
+
+1. Run a new instance of Visual Studio Code
+1. Install the VS Code Extension ['Cordova Tools'](https://marketplace.visualstudio.com/items?itemName=vsmobile.cordova-tools)
+1. You'll need to re-load VS Code for the changes to take effect.
+1. Use VS Code to open the root directory of the little_list Cordova project 
+   * that's the directory which has the `package.json` file
+1. Click on the 'Explorer' icon in VSCode. You can see:
+   * little_list - file tree, nicely colour coded according to file type
+1. Use the file browser to take you open the following file
+   * `<root>\www\js\app_specific\events\events.service.js`
+ 
+
+
+  
 
 
