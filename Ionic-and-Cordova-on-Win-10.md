@@ -445,7 +445,27 @@ We've found Visual Studio Code gives us the right combination:
 1. Click on the 'Debug' icon in VS Code's toolbar. 
    * You get the 'Debug' Pane being displayed.
    * You can see a Green 'play' arrow at the top, with a drop-down, next to it. The default is 'Run Android on device'.
+   * You can see a 'gear' settings button next to that
+   * You can see a button marked 'debug console` next that
+1. Press the 'debug console' button, to get a debug window 
 1. Press the play button to start a debug session
+1. You'll get a build process output appearing, followed by:
+```
+App successfully launched
+Attaching to android
+Forwarding debug port
+Attaching to app.
+```
+1. On the device, you'll see your app has launched.
+1. On the device, press the 'Update' button, in the little_list app.
+1. The app moves into the 'Updating' state.
+1. After a few moments, you should see the breakpoint hit in VSCode. 
+
+
+## Summary
+
+We've gone right through the set-up process for a cross-platform development on Windows 10, using Android as the target.
+Along the way, we've seen all the technologies on which this depends, and finally, we've topped it off with a really lightweight, elegant IDE, which we can use to debug cross-platform applications, live, on-device.
 
 
  
