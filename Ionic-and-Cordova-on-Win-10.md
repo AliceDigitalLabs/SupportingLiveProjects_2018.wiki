@@ -183,7 +183,8 @@ Python 2.7.15
 ```
    
 ### MS Build Tools
-Make sure you do this step, even if you have MS Visual Studio installed. The reason is that there is a NodeJS dependency on version 2.0 of the MS Build tools.
+Some NodeJS dependencies require a native build of components from C source code. MSBuild tools need to be installed to do this. 
+If you have MS Visual Studio installed, you **may** this step. **However**, there is a dependency on version 2.0 of the MS Build tools, which will produce errors when building **sass**. If this happens, return to this step and give it a try.
 
 #### Installation
 
@@ -327,7 +328,47 @@ Built the following apk(s):
         C:\Users\DigitalLabs\Documents\GitHub\little_list\little_list\code\little_list\platforms\android\app\build\outputs\apk\debug\app-debug.apk
 ```
 
-... stay tuned - we'll be adding a deployment to a device in just a tick...
+### Deployment
+When you have a build, Ionic and Cordova have the tools to deploy to a device. Doing this is preferable to running in emulator.
+
+#### Connecting your device
+Device connection is handled by the native build tools, so in this case it's the Android tool-chain. Google provides USB drivers for windows, and a tool called the ADB (Android Debug Bridge) to make the necessary software connections between your application and a debugger.
+You'll also need to activate debug functionality on your device.
+##### Activating your device
+Most device manufacturers have buried this functionality in their user interfaces, so it's wise to simply google for what you need to do. Which is:
+1. Allow installation of non-Play store apps (side loading)
+1. Activate debugging
+1. Trust the computer which you are making the connection from
+##### Installing the Google tools
+This is handled by Android Studio:
+
+1. Install the Google USB Drivers:
+   1. Start Android Studio
+   1. On the main front page, find the gear 'config' button, press it, and choose 'SDK Manager' from the drop-down list.
+   1. In the SDK Manager, go to the 'SDK Tools'.
+   1. You'll find a big list of components. Find the one called 'Google USB Driver'. Check its select box.
+   1. Find the 'Apply' button, to apply this change.
+   1. The SDK Manager will download and install the driver.
+1. Put the ADB in your PATH
+   1. In the SDK Manager, the box at the top is labelled 'Android SDK Location'.
+   1. Copy the path in this box to the clipboard
+   1. Use the Windows Start Bar's search box to bring up 'Environment Variables' for your account
+   1. Find the Environment Variable, PATH.
+   1. Add a ';' delimiter to the last entry, and then paste in the path from the clipboard. Add the subdirectory 'platform-tools'. For example
+      * C:\some-other\path;C:\Users\DigitalLabs\AppData\Local\Android\Sdk\platform-tools
+   1. Bring up a NEW command prompt, and type 
+   ```
+   adb version
+   ```
+   You should see something like
+   ```
+   Android Debug Bridge version 1.0.40
+   Version 4986621
+   Installed as C:\Users\DigitalLabs\AppData\Local\Android\Sdk\platform-tools\adb.exe
+   ``` 
+
+
+
 
 
  
