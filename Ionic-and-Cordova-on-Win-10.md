@@ -329,17 +329,15 @@ Built the following apk(s):
 ```
 
 ### Deployment
-When you have a build, Ionic and Cordova have the tools to deploy to a device. Doing this is preferable to running in emulator.
-
-#### Connecting your device
-Device connection is handled by the native build tools, so in this case it's the Android tool-chain. Google provides USB drivers for windows, and a tool called the ADB (Android Debug Bridge) to make the necessary software connections between your application and a debugger.
-You'll also need to activate debug functionality on your device.
-##### Activating your device
+When you have a build, Ionic and Cordova have the tools to deploy to a device. Doing this is preferable to running in emulator.  
+Device connection is handled by the native build tools, so in this case it's the Android tool-chain. Google provides USB drivers for windows, and a tool called the ADB (Android Debug Bridge) to make the necessary software connections between your application and a debugger.  
+You'll need to activate debug functionality on your device.  
+#### Activate your device
 Most device manufacturers have buried this functionality in their user interfaces, so it's wise to simply google for what you need to do. Which is:
 1. Allow installation of non-Play store apps (side loading)
 1. Activate debugging
 1. Trust the computer which you are making the connection from
-##### Installing the Google tools
+#### Install the Google tools
 This is handled by Android Studio:
 
 1. Install the Google USB Drivers:
@@ -365,23 +363,53 @@ This is handled by Android Studio:
    Android Debug Bridge version 1.0.40
    Version 4986621
    Installed as C:\Users\DigitalLabs\AppData\Local\Android\Sdk\platform-tools\adb.exe
-   ``` 
+   ```
+#### Connect your device
+Now you can connect your device via USB. 
+
+1. Windows should recognise you have device connected, and ask what you want to do with this device.
+   * Choose 'Take no action'
+1. On the device, you may have a notification that you are connected for debugging
+   * you may be asked if you trust this computer - confirm this.
 
 
+#### Confirm the connection
 
+1. in the command prompt, type:
+```
+adb devices
+```
+you should get a response like:
+```
+List of devices attached
+04d38ef7003c09c9        device
+```
 
+You're ready to deploy to device!
 
- 
+### Deploy
 
-
-
- 
-
-
-
-
-  
-
+In the command prompt, type:
+```
+ionic cordova run android
+```
+the build process will be run again. If all goes well, the process should complete like this:
+```
+BUILD SUCCESSFUL in 4s
+46 actionable tasks: 1 executed, 45 up-to-date
+Built the following apk(s):
+        C:\Users\DigitalLabs\Documents\GitHub\little_list\little_list\code\little_list\platforms\android\app\build\outputs\apk\debug\app-debug.apk
+ANDROID_HOME=C:\Users\DigitalLabs\AppData\Local\Android\Sdk
+JAVA_HOME=C:\java\jdk1.8.0_202
+No target specified, deploying to device '04d38ef7003c09c9'.
+none
+Skipping build...
+Built the following apk(s):
+        C:\Users\DigitalLabs\Documents\GitHub\little_list\little_list\code\little_list\platforms\android\app\build\outputs\apk\debug\app-debug.apk
+Using apk: C:\Users\DigitalLabs\Documents\GitHub\little_list\little_list\code\little_list\platforms\android\app\build\outputs\apk\debug\app-debug.apk
+Package name: io.ionic.starter
+LAUNCH SUCCESS
+```
 
 
 
