@@ -290,7 +290,7 @@ Now we'll clone the projects we want to use.
    cd .\little_list\code\little_list
    ```
 #### Prepare the code
-Like all projects in GitHub, little_list has a .gitignore file, which tells the Git clinet not to check in the binary files of the project, whgich are generate as part of the build process. This is a pretty standard file, which we got from [here](https://github.com/ionic-team/ionic/blob/master/.gitignore) use it in your next project.
+Like all projects in GitHub, little_list has a .gitignore file, which tells the Git client not to check in the binary files of the project, generated as part of the build process. This is a pretty standard file, which we got from [here](https://github.com/ionic-team/ionic/blob/master/.gitignore) use it in your next project.
 Because of the .gitignore file, the source code comes to us in a pretty basic state; it needs to be prepared.
 
 #### javascript
