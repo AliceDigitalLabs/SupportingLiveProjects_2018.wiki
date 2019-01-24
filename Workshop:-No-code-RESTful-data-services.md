@@ -1,3 +1,4 @@
+# Thanks for coming!
 # Before we begin
 ## Content
 *Please download the docs below - the links in the PDF won't work when viewed from the GitHub website.*
@@ -10,7 +11,6 @@ You'll need:
 * the Google Account we made at the beginning of the course
 
 # Introduction
-Thanks for coming!
 You can find the introduction chat [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/blob/master/documentation/workshops/no_code_restful_data_services/digitallabs_mmu_prof_dev_tools_2ext.pdf). 
 
 # Things To Do
