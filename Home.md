@@ -13,6 +13,10 @@
   
 # Latest
 
+## You've got a Windows Laptop. You want to do a Mobile App
+
+Develop for cross-platform, using Android in a just a few hours using our [set-up guide](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Ionic-and-Cordova-on-Win-10).
+
 ## We're Starting up the Workshops!
 
 Take a look at our workshop schedule [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops-2019)
