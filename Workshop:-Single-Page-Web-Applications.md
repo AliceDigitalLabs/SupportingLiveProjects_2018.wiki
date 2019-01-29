@@ -22,15 +22,26 @@ Observe and make changes to the code to give yourselves an idea of what is going
 Help each other; when you're ALL stuck, stick your hand up and we'll come along! 
 
 1. Forking [Urban Wild](https://github.com/aliceliveprojects/WildLogging)
-1. Running the site locally
 1. Hosting on GitHub Pages
+   * run your forked project on GitHub pages
+1. Running the site locally
+   * What is a 'scheme'?
+   * What is CORS?
 1. JAM (Javascript, APIs, Markup language)
+   * What is JAM?
 1. Javascript is unsecured
+   * Why?
 1. Anatomy of the application
    1. Starting the app - index, app
+      * index.html - defines all scripts which will be used in the app
+      * app.js - top level of the app defines top level module and sub-modules
    1. Modules, app states
+      * module definition provides a route to a set of VMC resources
    1. Views (Templates), Controllers
+      * Templates (HTML, CSS) provide the view layout
+      * Controller provide the access to the data Model, which the view will display
    1. Services
+      * Singleton resources which are accessed commonly by controllers, and provide a globally accessible resource
 1. Concepts
    1. HTML and CSS
    1. AngularJS
