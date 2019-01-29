@@ -44,8 +44,11 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * Singleton resources which are accessed commonly by controllers, and provide a globally accessible resource
 1. Concepts
    1. HTML and CSS
+    1. [What's so grate about HTML??](https://www.quora.com/What-is-so-special-in-HTML-and-HTML-5). Ho ho! :-D
    1. AngularJS
+     1. [What's so great about AngularJS?](https://www.quora.com/What-is-so-great-about-AngularJS)
    1. Data Binding
+     1. HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
    1. REST and APIs 
    1. JSON
    1. Promises
