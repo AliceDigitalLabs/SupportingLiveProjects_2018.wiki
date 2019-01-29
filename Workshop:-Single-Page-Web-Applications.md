@@ -13,7 +13,7 @@ To get the best out of your team, everyone needs to know the basics. In this wor
 **Prerequisites:** 
 1. [Backgrounder](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
 1. [GitHub Desktop](https://desktop.github.com/)
-1. [Google Chrome Browser](https://www.google.com/chrome/)
+1. [Firefox Browser](https://www.google.com/chrome/) - allows CORS for the file:// scheme (Chrome doesn't)
 
 **Stuff to look at:**
 We know that you are all at different stages in your understanding of SWPAs. 
