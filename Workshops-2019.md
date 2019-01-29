@@ -19,7 +19,7 @@ Here's our first set of workshops - we'll prepare more as we go:
 | Workshop: Do you know your project?              |    [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Do-you-know-your-project%3F)           | 17/01/19 |
 | Workshop: Mobile Applications: Ionic and Cordova |     [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Mobile-Applications:-Ionic-and-Cordova)          | 22/01/19 |
 | Workshop: No code RESTful data services          |      [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)         | 24/01/19 |
-| Workshop: Single Page Web Applications           |               | 29/01/19 |
+| Workshop: Single Page Web Applications           |   [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Single-Page-Web-Applications)            | 29/01/19 |
 | Workshop: Creating RESTful APIs                  |               | 31/01/19 |
 | Workshop: Creating a Postgres Back-end           |               | 05/02/19 |
 | Showcase Event                                   |               | 20/03/19 |
