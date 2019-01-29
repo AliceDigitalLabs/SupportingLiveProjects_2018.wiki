@@ -9,9 +9,9 @@ To get the best out of your team, everyone needs to know the basics. In this wor
 ## Here's a rough guide to what we'll be doing:
 
 **Goal:** Understanding the basics of a Single Page Web Application.   
-**Prerequisites:** Useful to have been at the last Workshop, where we looked at JAM. [Take a look now!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
+**Prerequisites:** Useful to have been at the last Workshop, where we looked at [JAM](https://jamstack.org/). [Take a look now!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
 
-1. Forking Urban Wild
+1. Forking [Urban Wild](https://github.com/aliceliveprojects/WildLogging)
 1. Running the site locally
 1. Hosting on GitHub Pages
 1. JAM (Javascript, APIs, Markup language)
