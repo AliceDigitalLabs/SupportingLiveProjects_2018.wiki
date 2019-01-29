@@ -4,7 +4,7 @@
 
 To get the best out of your team, everyone needs to know the basics. In this workshop, we'll be taking you through a Single Page Web Application, hosted on GitHub Pages.
 
-**DON'T FORGET TO BRING YOUR OWN LAPTOP (Mac or PC) an ANDROID device, and a MICRO USB CABLE**
+**DON'T FORGET TO BRING YOUR OWN LAPTOP (Mac or PC)**
 
 ## Here's a rough guide to what we'll be doing:
 
