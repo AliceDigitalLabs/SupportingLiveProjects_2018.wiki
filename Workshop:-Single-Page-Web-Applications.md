@@ -69,9 +69,8 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * AngularJS defines its own directives, and [you can too](https://www.w3schools.com/angular/angular_directives.asp)
       * deeper [dive](https://www.toptal.com/angular-js/angular-js-demystifying-directives)?
    1. AngularJS [deepdive](https://github.com/angular/angular.js/wiki/Dev-Guide)
-
-
-There are lots of things wrong with WildLogging. Fix 'em and send us a [pull request](https://help.github.com/articles/about-pull-requests/) - if we like it, we'll take it, and attribute the fix to you. Good for your portfolio. Win-win.
+1. Fix our code?
+   * There are lots of things wrong with WildLogging. Fix 'em and send us a [pull request](https://help.github.com/articles/about-pull-requests/) - if we like it, we'll take it, and attribute the fix to you. Good for your portfolio. Win-win.
 
 
 
