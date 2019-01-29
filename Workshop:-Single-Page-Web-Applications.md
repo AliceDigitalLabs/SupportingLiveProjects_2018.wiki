@@ -62,6 +62,7 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
    1. JSON
       * original and [best](https://www.json.org/)
       * more [practical](https://www.w3schools.com/js/js_json_intro.asp)?
+      * parsing, formatting [help](http://jsonviewer.stack.hu/)? 
    1. Promises
       * AngularJS Promises are supplied by [$q](https://dwmkerr.com/promises-in-angularjs-the-definitive-guide/)
       * [or..](https://toddmotto.com/promises-angular-q)
