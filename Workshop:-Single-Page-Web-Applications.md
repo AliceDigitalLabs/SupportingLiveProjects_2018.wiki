@@ -56,7 +56,7 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * $scope - [the glue between view and controller](https://www.tutorialsteacher.com/angularjs/angularjs-scope)
       * [vm is a more structured $scope](https://johnpapa.net/angularjss-controller-as-and-the-vm-variable/)
    1. Data Binding
-      * AngularJS: HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
+      * [AngularJS](https://www.w3schools.com/angular/angular_databinding.asp): HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
    1. REST and APIs
       * I refer you to... [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)! 
    1. JSON
