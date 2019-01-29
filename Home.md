@@ -13,7 +13,7 @@
   
 # Latest
 ## Workshop Tonight!
-(Single Page Web Applications)[https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Single-Page-Web-Applications]. An introduction to the [JAM](https://jamstack.org/) stack and SPWAs, using our own UrbanWild: WildLogging service.
+[Single Page Web Applications](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Single-Page-Web-Applications). An introduction to the [JAM](https://jamstack.org/) stack and SPWAs, using our own UrbanWild: WildLogging service.
 
 ## Workshop Tonight!
 [no-code RESTful data services](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services) an introduction to doing your own RESTful services.
