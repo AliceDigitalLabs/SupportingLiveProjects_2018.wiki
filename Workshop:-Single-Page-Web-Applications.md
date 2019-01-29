@@ -34,7 +34,7 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
 1. Javascript is unsecured
    * Why?
    * More about [web application security](https://auth0.com/blog/common-threats-in-web-app-security/)
-1. Anatomy of the application
+1. Anatomy of the WildLogging application
    1. What? You mean I have to [read stuff](https://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginner-guide-angularjs/)?
    1. Starting the app - index, app
       * index.html - defines all scripts which will be used in the app
@@ -69,3 +69,9 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * AngularJS defines its own directives, and [you can too](https://www.w3schools.com/angular/angular_directives.asp)
       * deeper [dive](https://www.toptal.com/angular-js/angular-js-demystifying-directives)?
    1. AngularJS [deepdive](https://github.com/angular/angular.js/wiki/Dev-Guide)
+
+
+There are lots of things wrong with WildLogging. Fix 'em and send us a [pull request](https://help.github.com/articles/about-pull-requests/) - if we like it, we'll take it, and attribute the fix to you. Good for your portfolio. Win-win.
+
+
+
