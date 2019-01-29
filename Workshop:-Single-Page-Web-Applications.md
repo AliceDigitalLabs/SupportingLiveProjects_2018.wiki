@@ -28,9 +28,12 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
    * What is a 'scheme'?
    * What is CORS?
 1. JAM (Javascript, APIs, Markup language)
-   * What is JAM?
+   * What is [JAM](https://jamstack.org/)?
+   * Hmm. I'd like to learn some [more](https://softwareengineeringdaily.com/2018/10/24/jam-stack-with-phil-hawksworth/)
+   * Wow. This stuff is [amazing](https://medium.com/memory-leak/the-jamstack-its-pretty-sweet-e0834e4e6bb7)!
 1. Javascript is unsecured
    * Why?
+   * More about [web application security](https://auth0.com/blog/common-threats-in-web-app-security/)
 1. Anatomy of the application
    1. Starting the app - index, app
       * index.html - defines all scripts which will be used in the app
@@ -39,17 +42,22 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * module definition provides a route to a set of VMC resources
    1. Views (Templates), Controllers
       * Templates (HTML, CSS) provide the view layout
-      * Controller provide the access to the data Model, which the view will display
+      * Controller provides the access to the data Model, which the view will display
    1. Services
       * Singleton resources which are accessed commonly by controllers, and provide a globally accessible resource
+   1. [More?](https://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginner-guide-angularjs/)
 1. Concepts
    1. HTML and CSS
-    1. [What's so grate about HTML??](https://www.quora.com/What-is-so-special-in-HTML-and-HTML-5). Ho ho! :-D
+      * [What's so great about HTML??](https://www.quora.com/What-is-so-special-in-HTML-and-HTML-5). Ho ho! :-D
    1. AngularJS
-     1. [What's so great about AngularJS?](https://www.quora.com/What-is-so-great-about-AngularJS)
+      * [What's so great about AngularJS?](https://www.quora.com/What-is-so-great-about-AngularJS)
+   1. $scope and VM
+      * $scope - [the glue between view and controller](https://www.tutorialsteacher.com/angularjs/angularjs-scope)
+      * [vm is a more structured $scope](https://johnpapa.net/angularjss-controller-as-and-the-vm-variable/)
    1. Data Binding
-     1. HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
+      * AngularJS: HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
    1. REST and APIs 
    1. JSON
    1. Promises
    1. Directives
+   1. AngularJS [deepdive](https://github.com/angular/angular.js/wiki/Dev-Guide)
