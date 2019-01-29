@@ -35,6 +35,7 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
    * Why?
    * More about [web application security](https://auth0.com/blog/common-threats-in-web-app-security/)
 1. Anatomy of the application
+   1. What? You mean I have to [read stuff](https://antjanus.com/blog/web-development-tutorials/front-end-development/comprehensive-beginner-guide-angularjs/)?
    1. Starting the app - index, app
       * index.html - defines all scripts which will be used in the app
       * app.js - top level of the app defines top level module and sub-modules
@@ -56,8 +57,15 @@ Help each other; when you're ALL stuck, stick your hand up and we'll come along!
       * [vm is a more structured $scope](https://johnpapa.net/angularjss-controller-as-and-the-vm-variable/)
    1. Data Binding
       * AngularJS: HTML elements in the view can be bound to variables in the controller and will automatically update when their value changes.
-   1. REST and APIs 
+   1. REST and APIs
+      * I refer you to... [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)! 
    1. JSON
+      * original and [best](https://www.json.org/)
+      * more [practical](https://www.w3schools.com/js/js_json_intro.asp)?
    1. Promises
+      * AngularJS Promises are supplied by [$q](https://dwmkerr.com/promises-in-angularjs-the-definitive-guide/)
+      * [or..](https://toddmotto.com/promises-angular-q)
    1. Directives
+      * AngularJS defines its own directives, and [you can too](https://www.w3schools.com/angular/angular_directives.asp)
+      * deeper [dive](https://www.toptal.com/angular-js/angular-js-demystifying-directives)?
    1. AngularJS [deepdive](https://github.com/angular/angular.js/wiki/Dev-Guide)
