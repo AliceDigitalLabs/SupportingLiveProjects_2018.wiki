@@ -9,7 +9,17 @@ To get the best out of your team, everyone needs to know the basics. In this wor
 ## Here's a rough guide to what we'll be doing:
 
 **Goal:** Understanding the basics of a Single Page Web Application.   
-**Prerequisites:** Useful to have been at the last Workshop, where we looked at [JAM](https://jamstack.org/). [Take a look now!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
+
+**Prerequisites:** 
+1. [Backgrounder](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)
+1. [GitHub Desktop](https://desktop.github.com/)
+1. [Google Chrome Browser](https://www.google.com/chrome/)
+
+**Stuff to look at:**
+We know that you are all at different stages in your understanding of SWPAs. 
+Choose where you are in the list below: we'll group you together with others doing the same stuff.  
+Observe and make changes to the code to give yourselves an idea of what is going on.    
+Help each other; when you're ALL stuck, stick your hand up and we'll come along! 
 
 1. Forking [Urban Wild](https://github.com/aliceliveprojects/WildLogging)
 1. Running the site locally
