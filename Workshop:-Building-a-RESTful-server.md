@@ -32,6 +32,6 @@ This article will take you through:
 **Tasks**
 1. Use [this how-to](https://github.com/aliceliveprojects/WildLoggingDBParent) as a basis for your own API service.
 
-
+As usual, we're here to help. We'll use the first 10 minutes to briefly describe 'The Plan', and then we'll set-to. Any problems or questions, give us a shout!
 
 
