@@ -13,7 +13,7 @@
   
 # Latest
 ## Workshop Tonight!
-[Building a RESTFul Server](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Building-a-RESTful-server)
+[Building a RESTFul Server](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Building-a-RESTful-server). Building on the previous workshop content to create your own API, server and Postgres backend. Sweet!
 
 ## Workshop Tonight!
 [Single Page Web Applications](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Single-Page-Web-Applications). An introduction to the [JAM](https://jamstack.org/) stack and SPWAs, using our own UrbanWild: WildLogging service.
