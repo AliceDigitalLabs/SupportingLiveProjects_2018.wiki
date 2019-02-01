@@ -11,7 +11,13 @@ You'll have to enable this facility:
 1. Go to System Preferences
 1. In the Preferences windoow, choose 'keyboard'
 1. Choose 'Shortcuts'
-1. 
+1. In the left-hand pane, choose 'services'
+1. In the right-hand list, make sure you switch on the setting 'New Terminal At Folder' in  'files and folders'.
+
+Now, when you right click on a folder in Finder, you'll be able to bring up a command window there.
+
+To test this, bring up the terminal in a folder, and type `pwd`. Check that the working directory of th terminal is the same as the folder which you spawned it from. 
+
 
 
 ### Showing Hidden Files
