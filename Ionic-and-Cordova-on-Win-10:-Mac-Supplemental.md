@@ -80,6 +80,9 @@ To make terminal **re-read** the environment variables when you have changed the
 source ~/.bash_profile
 ```
 
+### JAVA
+If you're look for how to set the PATH and JAVA_HOME - take a look [here](https://stackoverflow.com/questions/32517507/how-to-set-java-home-environment-on-mac)
+
 
 **THAT'S IT!** :-)
 
