@@ -160,6 +160,11 @@ Our target SDK for Little List is Lollipop (5.1)
    6.4.1
    ```
 1. and then type:
+
+   ```bash
+   node --version
+   ```
+   You should get: 
    ```bash
    v10.15.0
    ```
