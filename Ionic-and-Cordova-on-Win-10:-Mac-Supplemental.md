@@ -19,5 +19,13 @@ Now, when you right click on a folder in Finder, you'll be able to bring up a co
 To test this, bring up the terminal in a folder, and type `pwd`. Check that the working directory of th terminal is the same as the folder which you spawned it from. 
 
 
-
 ### Showing Hidden Files
+In macosx, any files prefixed by a '.' are hidden by the Finder. You need to change this setting.
+
+1. Open Terminal 
+1. use the following command:
+```bash 
+defaults write com.apple.finder AppleShowAllFiles YES.
+```
+1. Hold the 'Option/alt' key, then right click on the Finder icon in the dock and click Relaunch.
+
