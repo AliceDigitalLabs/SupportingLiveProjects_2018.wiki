@@ -1,6 +1,11 @@
 ## Setting up an Ionic/Cordova development system on Windows 10
 In this example, we're setting up an Ionic / Cordova development system on a fresh Windows 10 'Express' install, on Oracle Virtual Box, running on a MacPro, High Sierra. We've installed the Oracle VirtualBox Guest Additions Image. Plus an automatic update. Meh.
 
+## Got a Mac?
+
+You can the same installation order as we have below, but take a look at some of the differences you're likely to encounter [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Ionic-and-Cordova-on-Win-10:-Mac-Supplemental)
+
+
 
 ## Prerequisites
 * **We've installed Chrome Browser, and made it the default browser.**
