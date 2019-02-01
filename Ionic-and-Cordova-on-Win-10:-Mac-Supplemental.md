@@ -14,9 +14,13 @@ You'll have to enable this facility:
 1. In the left-hand pane, choose 'services'
 1. In the right-hand list, make sure you switch on the setting 'New Terminal At Folder' in  'files and folders'.
 
+(You may need to hold the 'Option/alt' key, then right click on the Finder icon in the dock and click Relaunch.)
+
 Now, when you right click on a folder in Finder, you'll be able to bring up a command window there.
 
-To test this, bring up the terminal in a folder, and type `pwd`. Check that the working directory of th terminal is the same as the folder which you spawned it from. 
+To test this, bring up the terminal in a folder, and type `pwd`. Check that the working directory of the terminal is the same as the folder which you spawned it from. 
+
+
 
 ### Using 'sudo'
 *Sometimes* you will need to do something using administrative privileges. If you're using Terminal to execute commands, you can do this by prepending the command 
