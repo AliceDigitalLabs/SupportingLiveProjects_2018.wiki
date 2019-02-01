@@ -29,3 +29,48 @@ defaults write com.apple.finder AppleShowAllFiles YES.
 ```
 1. Hold the 'Option/alt' key, then right click on the Finder icon in the dock and click Relaunch.
 
+### Setting environment variables
+
+To change the environment variables, you need to change the content of the following file:
+
+```bash
+~/.bash_profile
+```
+
+Be careful! If you're unsure of what you change, make a copy of the file before you change it :-)
+
+Environment variables are set like this:
+
+```
+export MY_VAR="some value"
+```
+
+you can also prepend values to a variable like this:
+
+```
+export MY_VAR="somestuff$MYVAR"
+```
+
+This makes it very useful for adding values to your path. For example:
+
+```
+export PATH="/usr/local/opt/node@8/bin:$PATH"
+export PATH="/usr/local/opt/gradle-4.10.2/bin:$PATH"
+export PATH="/usr/local/opt/Android/sdk/platform-tools:$PATH"
+```
+
+When you start a process, such as terminal session, your environment variables are read. 
+To make terminal **re-read** the environment variables when you have changed them, issue the following command:
+
+```bash
+source ~/.bash_profile
+```
+
+
+**THAT'S IT!** :-)
+
+
+
+
+
+
