@@ -12,8 +12,6 @@ That's why we're putting on **Workshops!**
 
 Each workshop has a main topic: we'll introduce it, point in the direction of the resources we have, and then let you work on your projects in that area. Most projects have commonalities, so you should aways find something of relevance. If not, come anyway; we're here, and will help you with whatever problems you have. 
 
-Here's our first set of workshops - we'll prepare more as we go:
-
 | Workshop                                         | What's in it? | Date     |
 | ------------------------------------------------ | ------------- | -------- |
 | Workshop: Do you know your project?              | [this](/wiki/Workshop:-Do-you-know-your-project%3F) | 17/01/19 |
