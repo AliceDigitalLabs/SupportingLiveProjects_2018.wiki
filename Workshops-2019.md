@@ -21,7 +21,7 @@ Here's our first set of workshops - we'll prepare more as we go:
 | Workshop: No code RESTful data services          |      [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-No-code-RESTful-data-services)         | 24/01/19 |
 | Workshop: Single Page Web Applications           |   [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Single-Page-Web-Applications)            | 29/01/19 |
 | Workshop: Building a RESTful Server                  |  [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshop:-Building-a-RESTful-server)             | 31/01/19 |
-| Workshop: All-group Drop-in          |               | 05/02/19 |
+| Workshop: All-group Drop-in          |  [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)             | 05/02/19 |
 | Showcase Event                                   |               | 20/03/19 |
 
 
