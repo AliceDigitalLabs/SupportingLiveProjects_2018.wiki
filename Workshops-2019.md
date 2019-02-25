@@ -26,8 +26,8 @@ Each workshop has a main topic: we'll introduce it, point in the direction of th
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 19/02/19 |
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 21/02/19 |
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 25/02/19 |
-| Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 28/02/19 |
-| Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 05/03/19 |
+| Workshop: All-group Drop-in | **NOT THIS WEEK!** | 28/02/19 |
+| Workshop: All-group Drop-in | **NOT THIS WEEK!** | 05/03/19 |
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 07/03/19 |
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 12/03/19 |
 | Workshop: All-group Drop-in | [this](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2018/wiki/Workshops:-Drop-ins)  | 14/03/19 |
